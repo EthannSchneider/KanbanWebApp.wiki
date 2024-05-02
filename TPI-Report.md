@@ -1,18 +1,43 @@
 # Analyse préliminaire
-## Introduction 
+## Introduction
+Ce rapport présente le projet de travail pratique individuel (TPI) réalisé dans le cadre de ma formation en 4ème année de CFC Informaticien. Ce projet consiste en le développement d'une application web de gestion de projet utilisant la méthode Kanban. Cette application sera dotée d'un backend développé en Java Spring Boot et d'un frontend en Angular.
 
 ## Objectifs
+Les objectifs de ce projet sont les suivants :
+- Développer une application de gestion de projet kanban
+  - Une page d'acceuil avec la liste des kanban
+  - Une page pour ajouter des tâches sur le tableau kanban et les déplacer de a faire, en cours, finis, ect...
+  - Le Kanban doit permettre à plusieurs personnes de travailler simultanément sur différentes tâches, ce qui nécessite une gestion efficace de la concurrence.
+- Faire une applications avec le frameworks spring boot 
+- Faire une applications avec le frameworks angular
 
 ## Planification initiale
+![PlanificationInitial](img/PlanificationInitial.png)
+
+## Planification initiale détaillé
+![PlanificationDetailler](img/PlanificationDetailler.png)
 
 # Analyse / Conception
 ## Concept
 
+### MLD
+
+### MCD
+
+### Maquette Frontend
+
 ## Stratégie de test
+La stratégie de test pour ce projet comprendra l'utilisation de tests unitaires pour le backend, ainsi que des tests manuels pour le frontend.
+
+### Tests Unitaires (Backend)
+Les tests unitaires seront mis en place pour évaluer le bon fonctionnement des différentes composantes du backend développé en Java Spring Boot. Ces tests visent à vérifier le comportement des méthodes et des fonctionnalités unitaires de manière automatisée. Ils seront écrits en utilisant des frameworks de test tels que JUnit.
+
+### Tests Manuels (Frontend)
+Les tests manuels seront réalisés sur le frontend développé en Angular. Ils consisteront en des vérifications humaines interactives pour s'assurer que l'interface utilisateur fonctionne comme prévu et offre une expérience utilisateur optimale. Les tests manuels couvriront différents scénarios d'utilisation, en simulant les actions des utilisateurs finaux. Les résultats des tests seront consignés dans un tableau. À long terme, une solution de test automatique, telle que Selenium ou un autre framework, pourrait être une alternative bénéfique. Toutefois, en raison des contraintes de temps, les tests manuels suffiront pour assurer la qualité du projet. Je prévois de faire tester mon application par quelques personnes.
 
 ## Risques techniques
 
-## Planification
+## Planification
 
 ## Dossier de conception
 
