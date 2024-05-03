@@ -40,13 +40,22 @@ Les tests manuels seront réalisés sur le frontend développé en Angular. Ils 
 ## Planification
 
 ## Dossier de conception
+### Logiciels
+
+- Visual Studio Code 1.89.0 (Universal)
+- Spring boot 3.2.2
+- Java 17.0.10 2024-01-16
+  - Maven 3.9.6
+- Angular 17.3.6
+  - NodeJS 21.6.2
+  - NPM 10.5.0
 
 # Réalisation
 ## Dossier de réalisation
 
 ## Description des tests effectués
 
-## Erreurs restantes
+## Erreurs restantes
 
 ## Liste des documents fournis
 
@@ -55,7 +64,14 @@ Les tests manuels seront réalisés sur le frontend développé en Angular. Ils 
 # Annexes
 ## Résumé du rapport du TPI
 
-## Sources – Bibliographie
+## Sources
+https://github.com/FraktonDevelopers/spring-boot-angular-maven-build
+https://github.com/github/gitignore/blob/main/Maven.gitignore
+https://github.com/github/gitignore/blob/main/Java.gitignore
+https://angular.io/guide/setup-local
+https://angular.io/tutorial/tour-of-heroes/toh-pt0
+
+## Bibliographie
 
 ## Manuel de déploiement
 
