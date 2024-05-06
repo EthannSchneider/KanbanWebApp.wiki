@@ -30,12 +30,10 @@ Les objectifs de ce projet sont les suivants :
 La stratégie de test pour ce projet comprendra l'utilisation de tests unitaires pour le backend, ainsi que des tests manuels pour le frontend.
 
 ### Tests Unitaires (Backend)
-Les tests unitaires seront mis en place pour évaluer le bon fonctionnement des différentes composantes du backend développé en Java Spring Boot. Ces tests visent à vérifier le comportement des méthodes et des fonctionnalités unitaires de manière automatisée. Ils seront écrits en utilisant des frameworks de test tels que JUnit.
+Les tests unitaires seront mis en place pour évaluer le bon fonctionnement des différentes composantes du backend développé en Java Spring Boot. Ces tests visent à vérifier le comportement des méthodes et des fonctionnalités unitaires de manière automatisée. Ils seront écrits en utilisant des frameworks de test tels que JUnit et Mockito.
 
 ### Tests Manuels (Frontend)
 Les tests manuels seront réalisés sur le frontend développé en Angular. Ils consisteront en des vérifications humaines interactives pour s'assurer que l'interface utilisateur fonctionne comme prévu et offre une expérience utilisateur optimale. Les tests manuels couvriront différents scénarios d'utilisation, en simulant les actions des utilisateurs finaux. Les résultats des tests seront consignés dans un tableau. À long terme, une solution de test automatique, telle que Selenium ou un autre framework, pourrait être une alternative bénéfique. Toutefois, en raison des contraintes de temps, les tests manuels suffiront pour assurer la qualité du projet. Je prévois de faire tester mon application par quelques personnes.
-
-## Risques techniques
 
 ## Planification
 
@@ -70,6 +68,8 @@ https://github.com/github/gitignore/blob/main/Maven.gitignore
 https://github.com/github/gitignore/blob/main/Java.gitignore
 https://angular.io/guide/setup-local
 https://angular.io/tutorial/tour-of-heroes/toh-pt0
+https://v6.material.angular.io/
+https://angular.io/guide/event-binding
 
 ## Bibliographie
 

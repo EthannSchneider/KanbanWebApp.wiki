@@ -18,3 +18,9 @@
 |               |                 |       | mise en place du repo github                                           |                                           |
 |               |                 | 3.25h | Dévelopement sur la fonctionnalité du tableau kanban côté backend      |                                           |
 |               |                 | 0.5h  | Clean de ma documentation + clean de mon journal de travail            |                                           |
+| 5 Mai 2024    | 6h              | 0.5h  | Implémentation final de la openapi docs sur l'application              |                                           |
+|               |                 | 0.75h | Ajout d'un champ box colors dans la table kanban pour le frontend      |                                           |
+|               |                 |       | + Ajout du controlleur pour retourner un objet kanban avec son nom     |                                           |
+|               |                 | 0.25h | Discution avec M. Wyssa sur l'avancement du projet                     |                                           |
+|               |                 | 1.5h  | Ajout de test unitaire pour le controller et le service kanban         |                                           |
+|               |                 | 3h    | Ajout du frontend en angular et de la page d'acceuil                   |                                           |
