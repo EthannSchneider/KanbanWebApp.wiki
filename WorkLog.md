@@ -16,4 +16,5 @@
 | 3 Mai 2024    | 6.75h           | 1.5h  | Finissions des maquettes frontend avec figma                           |                                           |
 |               |                 | 1.5h  | Mise en place de l'envrionement de developement java avec angular      |                                           |
 |               |                 |       | mise en place du repo github                                           |                                           |
-
+|               |                 | 3.25h | Dévelopement sur la fonctionnalité du tableau kanban côté backend      |                                           |
+|               |                 | 0.5h  | Clean de ma documentation + clean de mon journal de travail            |                                           |
