@@ -1,26 +1,29 @@
 # Journal de travails Ethann
 
-| Jours         | Heure Par Jours | Heure | Description                                                            | Problème/Remarque                         |
-|---------------|-----------------|-------|------------------------------------------------------------------------|-------------------------------------------|
-| 30 Avril 2024 | 6h              | 1h    | Prise en main / lecture du cahier des charges                          | Numéro de téléphone incorrect dans le cdc |
-|               |                 | 0.5h  | Visite de l’expert M. Malherbe + cahier des charges signés             |                                           |
-|               |                 | 2h    | Préparation des tâches sur mon board kanban sur github                 |                                           |
-|               |                 | 1h    | Planification initiale                                                 |                                           |
-|               |                 | 1.25h | Création du git et publication du wiki github                          |                                           |
-|               |                 | 0.25h | Envoie de la planification initiale                                    |                                           |
-| 2 Mai 2024    | 5.25h           | 0.25h | Discution avec M. Ithurbide sur la planification initiale et detaillé  |                                           |
-|               |                 | 0.25h | Discution avec M. Wyssa mise au point quelque question sur la          |                                           |
-|               |                 |       | planification initiale et détaillé                                     |                                           |
-|               |                 | 3.5h  | Création de la planification détaillé                                  |                                           |
-|               |                 | 1.25h | Création des prémière maquette pour le frontend avec figma             |                                           |
-| 3 Mai 2024    | 6.75h           | 1.5h  | Finissions des maquettes frontend avec figma                           |                                           |
-|               |                 | 1.5h  | Mise en place de l'envrionement de developement java avec angular      |                                           |
-|               |                 |       | mise en place du repo github                                           |                                           |
-|               |                 | 3.25h | Dévelopement sur la fonctionnalité du tableau kanban côté backend      |                                           |
-|               |                 | 0.5h  | Clean de ma documentation + clean de mon journal de travail            |                                           |
-| 5 Mai 2024    | 6h              | 0.5h  | Implémentation final de la openapi docs sur l'application              |                                           |
-|               |                 | 0.75h | Ajout d'un champ box colors dans la table kanban pour le frontend      |                                           |
-|               |                 |       | + Ajout du controlleur pour retourner un objet kanban avec son nom     |                                           |
-|               |                 | 0.25h | Discution avec M. Wyssa sur l'avancement du projet                     |                                           |
-|               |                 | 1.5h  | Ajout de test unitaire pour le controller et le service kanban         |                                           |
-|               |                 | 3h    | Ajout du frontend en angular et de la page d'acceuil                   |                                           |
+| Jours         | Heure Par Jours | Heure | Description                                                            | Problème/Remarque                                |
+|---------------|-----------------|-------|------------------------------------------------------------------------|--------------------------------------------------|
+| 30 Avril 2024 | 6h              | 1h    | Prise en main / lecture du cahier des charges                          | Numéro de téléphone incorrect dans le cdc        |
+|               |                 | 0.5h  | Visite de l’expert M. Malherbe + cahier des charges signés             |                                                  |
+|               |                 | 2h    | Préparation des tâches sur mon board kanban sur github                 |                                                  |
+|               |                 | 1h    | Planification initiale                                                 |                                                  |
+|               |                 | 1.25h | Création du git et publication du wiki github                          |                                                  |
+|               |                 | 0.25h | Envoie de la planification initiale                                    |                                                  |
+| 2 Mai 2024    | 5.25h           | 0.25h | Discution avec M. Ithurbide sur la planification initiale et detaillé  |                                                  |
+|               |                 | 0.25h | Discution avec M. Wyssa mise au point quelque question sur la          |                                                  |
+|               |                 |       | planification initiale et détaillé                                     |                                                  |
+|               |                 | 3.5h  | Création de la planification détaillé                                  |                                                  |
+|               |                 | 1.25h | Création des prémière maquette pour le frontend avec figma             |                                                  |
+| 3 Mai 2024    | 6.75h           | 1.5h  | Finissions des maquettes frontend avec figma                           |                                                  |
+|               |                 | 1.5h  | Mise en place de l'envrionement de developement java avec angular      |                                                  |
+|               |                 |       | mise en place du repo github                                           |                                                  |
+|               |                 | 3.25h | Dévelopement sur la fonctionnalité du tableau kanban côté backend      |                                                  |
+|               |                 | 0.5h  | Clean de ma documentation + clean de mon journal de travail            |                                                  |
+| 5 Mai 2024    | 6h              | 0.5h  | Implémentation final de la openapi docs sur l'application              |                                                  |
+|               |                 | 0.75h | Ajout d'un champ box colors dans la table kanban pour le frontend      |                                                  |
+|               |                 |       | + Ajout du controlleur pour retourner un objet kanban avec son nom     |                                                  |
+|               |                 | 0.25h | Discution avec M. Wyssa sur l'avancement du projet                     |                                                  |
+|               |                 | 1.5h  | Ajout de test unitaire pour le controller et le service kanban         |                                                  |
+|               |                 | 3h    | Ajout du frontend en angular et de la page d'acceuil                   |                                                  |
+| 6 Mai 2024    | 6h              | 3h30  | Ajout d'une popup pour créer un nouveau board sur la page d'acceuil    | Problème avec des dépendance et le moyen que     |
+|               |                 |       |                                                                        | j'avais de créer une pop-up heureusement régler  |
+|               |                 |       |                                                                        | mais j'ai passer beaucoup de temps dessus        |
