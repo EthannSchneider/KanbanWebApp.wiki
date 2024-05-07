@@ -25,6 +25,29 @@ Les objectifs de ce projet sont les suivants :
 ### MCD
 
 ### Maquette Frontend
+#### Acceuil
+![La maquette de la page d'acceuil du site](img/maquette/Home.png)
+La maquette de la page d'acceuil du site
+
+#### Création d'un nouveau board (pop-up)
+![La popup qui permet de créer un nouveau board kanban](img/maquette/popupCreation.png)
+La popup qui permet de créer un nouveau board kanban
+
+#### L'aperçu du board kanban 
+![le board kanban avec les tache que l'on peut déplacer](img/maquette/KanbanBoard.png)
+Le board kanban avec les tache que l'on peut déplacer
+
+#### Backlog kanban 
+![le backlog avec toutes les tâche en création](img/maquette/KanbanBacklog.png)
+le backlog avec toutes les tâche en création
+
+#### Les details d'une tâche 
+![la page des details d'une tâche](img/maquette/TacheDetails.png)
+la page des details d'une tâche
+
+#### Les réglage du board kanban
+![Les réglage du board kanban avec la possibilté de supprimé et modifier](img/maquette/boardSetting.png)
+Les réglage du board kanban avec la possibilté de supprimé et modifier
 
 ## Stratégie de test
 La stratégie de test pour ce projet comprendra l'utilisation de tests unitaires pour le backend, ainsi que des tests manuels pour le frontend.
@@ -70,6 +93,7 @@ https://angular.io/guide/setup-local
 https://angular.io/tutorial/tour-of-heroes/toh-pt0
 https://v6.material.angular.io/
 https://angular.io/guide/event-binding
+https://css-tricks.com/snippets/css/a-guide-to-flexbox/
 
 ## Bibliographie
 

@@ -24,6 +24,10 @@
 |               |                 | 0.25h | Discution avec M. Wyssa sur l'avancement du projet                     |                                                  |
 |               |                 | 1.5h  | Ajout de test unitaire pour le controller et le service kanban         |                                                  |
 |               |                 | 3h    | Ajout du frontend en angular et de la page d'acceuil                   |                                                  |
-| 6 Mai 2024    | 6h              | 3h30  | Ajout d'une popup pour créer un nouveau board sur la page d'acceuil    | Problème avec des dépendance et le moyen que     |
-|               |                 |       |                                                                        | j'avais de créer une pop-up heureusement régler  |
-|               |                 |       |                                                                        | mais j'ai passer beaucoup de temps dessus        |
+| 6 Mai 2024    | 6h              | 3h    | Ajout d'une popup pour créer un nouveau board sur la page d'acceuil    | Problème de dépendance et le moyen que           |
+|               |                 |       |                                                                        | j'avais de créer une pop-up sur angular          |
+|               |                 |       |                                                                        | j'ai réglé le problpme mais j'ai passer          |
+|               |                 |       |                                                                        | beaucoup de temps dessus                         |
+|               |                 | 2.5h  | création de la page de modification des board kanban avec la           |                                                  |
+|               |                 |       | possibilété d'éditer tout les champs + supprimer les kanbans           |                                                  |
+|               |                 | 0.5h  | documentation de la partie conceptions modifications sur les maquettes |                                                  |
