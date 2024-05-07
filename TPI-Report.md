@@ -24,7 +24,7 @@ Les objectifs de ce projet sont les suivants :
 
 ### MCD
 
-### Maquette Frontend
+### Maquette Frontend
 
 ## Stratégie de test
 La stratégie de test pour ce projet comprendra l'utilisation de tests unitaires pour le backend, ainsi que des tests manuels pour le frontend.
