@@ -31,3 +31,9 @@
 |               |                 | 2.5h  | création de la page de modification des board kanban avec la           |                                                  |
 |               |                 |       | possibilété d'éditer tout les champs + supprimer les kanbans           |                                                  |
 |               |                 | 0.5h  | documentation de la partie conceptions modifications sur les maquettes |                                                  |
+| 13 Mai 2024   | 6h              | 2.5h  | Developement de la feature sur les tâches backend                      |                                                  |
+|               |                 | 1h    | Developement des tests unitaire pour la tâche backend pour la gestion  |                                                  |
+|               |                 | 1.5h  | Developement frontend mise en place de la barre de navigation pour le  |                                                  |
+|               |                 |       | Backlog et le board                                                    |                                                  |
+|               |                 | 1h    | Mise en place du board avec une fonctionnallité de drag & drop         | pas finis de faire le drag & drop car je n'ai    |
+|               |                 |       |                                                                        | jamais fais ça                                   |

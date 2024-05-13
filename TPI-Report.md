@@ -94,6 +94,7 @@ https://angular.io/tutorial/tour-of-heroes/toh-pt0
 https://v6.material.angular.io/
 https://angular.io/guide/event-binding
 https://css-tricks.com/snippets/css/a-guide-to-flexbox/
+https://medium.com/paysafe-bulgaria/springboot-dto-validation-good-practices-and-breakdown-fee69277b3b0
 
 ## Bibliographie
 
