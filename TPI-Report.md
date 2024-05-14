@@ -97,6 +97,7 @@ https://css-tricks.com/snippets/css/a-guide-to-flexbox/
 https://medium.com/paysafe-bulgaria/springboot-dto-validation-good-practices-and-breakdown-fee69277b3b0
 https://stackoverflow.com/questions/4094126/how-to-add-border-radius-on-table-row
 https://stackoverflow.com/questions/3825990/http-response-code-for-post-when-resource-already-exists
+https://stackoverflow.com/questions/42664974/how-to-pass-data-to-dialog-of-angular-material-2
 
 ## Bibliographie
 
