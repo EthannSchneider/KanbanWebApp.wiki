@@ -38,9 +38,10 @@
 |               |                 | 1h    | Mise en place du board avec une fonctionnallité de drag & drop         | pas finis de faire le drag & drop car je n'ai    |
 |               |                 |       |                                                                        | jamais fais ça                                   |
 | 14 Mai 2024   | 6h              | 1.5h  | drag & drop et board avec le déplacement des tâches finis              |                                                  |
-|               |                 | 1.5h  | ajout de la page de backlog                                            |                                                  |
-|               |                 | 1.5h  | ajout de la page des details de tâche                                  |                                                  |
+|               |                 | 1h    | ajout de la page de backlog                                            |                                                  |
+|               |                 | 2h    | ajout de la page des details de tâche                                  |                                                  |
 |               |                 | 0.5h  | correction de petit bug quand on envoyer une requete avec une trop     |                                                  |
 |               |                 |       | grand description une rreur sql étais lancé et aussi quand la          |                                                  |
 |               |                 |       | descripition ou le titre et trop grand le css afficher pas             |                                                  |
 |               |                 |       | correctement le texte                                                  |                                                  |
+|               |                 | 1h    | Ajout de la page de création des tâches + suppression de la tâche      |                                                  |
