@@ -18,21 +18,21 @@
 |               |                 |       | mise en place du repo github                                           |                                                  |
 |               |                 | 3.25h | Dévelopement sur la fonctionnalité du tableau kanban côté backend      |                                                  |
 |               |                 | 0.5h  | Clean de ma documentation + clean de mon journal de travail            |                                                  |
-| 5 Mai 2024    | 6h              | 0.5h  | Implémentation final de la openapi docs sur l'application              |                                                  |
+| 6 Mai 2024    | 6h              | 0.5h  | Implémentation final de la openapi docs sur l'application              |                                                  |
 |               |                 | 0.75h | Ajout d'un champ box colors dans la table kanban pour le frontend      |                                                  |
 |               |                 |       | + Ajout du controlleur pour retourner un objet kanban avec son nom     |                                                  |
 |               |                 | 0.25h | Discution avec M. Wyssa sur l'avancement du projet                     |                                                  |
 |               |                 | 1.5h  | Ajout de test unitaire pour le controller et le service kanban         |                                                  |
-|               |                 | 3h    | Ajout du frontend en angular et de la page d'acceuil                   |                                                  |
-| 6 Mai 2024    | 6h              | 3h    | Ajout d'une popup pour créer un nouveau board sur la page d'acceuil    | Problème de dépendance et le moyen que           |
+|               |                 | 3h    | Ajout du frontend en angular et mise en place de la page d'acceuil     |                                                  |
+| 7 Mai 2024    | 6h              | 3h    | Ajout d'une popup pour créer un nouveau board sur la page d'acceuil    | Problème de dépendance et le moyen que           |
 |               |                 |       |                                                                        | j'avais de créer une pop-up sur angular          |
 |               |                 |       |                                                                        | j'ai réglé le problpme mais j'ai passer          |
 |               |                 |       |                                                                        | beaucoup de temps dessus                         |
 |               |                 | 2.5h  | création de la page de modification des board kanban avec la           |                                                  |
 |               |                 |       | possibilété d'éditer tout les champs + supprimer les kanbans           |                                                  |
 |               |                 | 0.5h  | documentation de la partie conceptions modifications sur les maquettes |                                                  |
-| 13 Mai 2024   | 6h              | 2.5h  | Developement de la feature sur les tâches backend                      |                                                  |
-|               |                 | 1h    | Developement des tests unitaire pour la tâche backend pour la gestion  |                                                  |
+| 13 Mai 2024   | 6h              | 2.5h  | Developement des task dans les kanban board côté backend               |                                                  |
+|               |                 | 1h    | Developement des tests unitaire pour la gestion des tâche côté backend |                                                  |
 |               |                 | 1.5h  | Developement frontend mise en place de la barre de navigation pour le  |                                                  |
 |               |                 |       | Backlog et le board                                                    |                                                  |
 |               |                 | 1h    | Mise en place du board avec une fonctionnallité de drag & drop         | pas finis de faire le drag & drop car je n'ai    |
@@ -45,8 +45,8 @@
 |               |                 |       | descripition ou le titre et trop grand le css afficher pas             |                                                  |
 |               |                 |       | correctement le texte                                                  |                                                  |
 |               |                 | 1h    | Ajout de la page de création des tâches + suppression de la tâche      |                                                  |
-| 16 Mai 2024   | 5.25h           | 0.25h | Mise a jour des maquettes                                              |                                                  |
-|               |                 | 0.25h | Test simple de l'application                                           |                                                  |
+| 16 Mai 2024   | 5.25h           | 0.5h  | Mise a jour des maquettes                                              |                                                  |
 |               |                 | 0.5h  | Génération MLD                                                         |                                                  |
 |               |                 | 0.75h | Création MCD                                                           |                                                  |
 |               |                 | 0.25h | Visite de l’expert M. Melly                                            |                                                  |
+|               |                 | 2.5h  | Mise a jour de la planification réel                                   |                                                  |
