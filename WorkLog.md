@@ -50,3 +50,4 @@
 |               |                 | 0.75h | Création MCD                                                           |                                                  |
 |               |                 | 0.25h | Visite de l’expert M. Melly                                            |                                                  |
 |               |                 | 2.5h  | Mise a jour de la planification réel                                   |                                                  |
+|               |                 | 0.75h | Mise a jour de la planification réel                                   |                                                  |

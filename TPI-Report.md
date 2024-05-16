@@ -19,15 +19,13 @@ Les objectifs de ce projet sont les suivants :
 
 # Analyse / Conception
 ## Concept
-
 ### MCD
-
 ![Modele Conceptuelle de données créer avec draw.IO](img/MCD.jpg)
+Modele Conceptuelle de données créer avec draw.IO
 
 ### MLD
-
-![Modele logique de données générer avec DBeaver 24.0.4.202405051837](img/MLD.png)
-Modele logique de données générer avec DBeaver 24.0.4.202405051837
+![Modele logique de données générer avec DBeaver](img/MLD.png)
+Modele logique de données générer avec DBeaver
 
 ### Maquette Frontend
 #### Acceuil
@@ -71,7 +69,6 @@ Les tests manuels seront réalisés sur le frontend développé en Angular. Ils 
 
 ## Dossier de conception
 ### Logiciels
-
 - Visual Studio Code 1.89.0 (Universal)
 - Spring boot 3.2.2
 - Java 17.0.10 2024-01-16
@@ -79,6 +76,7 @@ Les tests manuels seront réalisés sur le frontend développé en Angular. Ils 
 - Angular 17.3.6
   - NodeJS 21.6.2
   - NPM 10.5.0
+- DBeaber 24.0.4.202405051837
 
 # Réalisation
 ## Dossier de réalisation
@@ -108,6 +106,7 @@ https://stackoverflow.com/questions/4094126/how-to-add-border-radius-on-table-ro
 https://stackoverflow.com/questions/3825990/http-response-code-for-post-when-resource-already-exists
 https://stackoverflow.com/questions/42664974/how-to-pass-data-to-dialog-of-angular-material-2
 https://app.diagrams.net/
+https://dbeaver.io/
 
 ## Bibliographie
 
