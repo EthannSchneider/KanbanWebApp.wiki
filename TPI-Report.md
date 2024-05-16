@@ -20,9 +20,14 @@ Les objectifs de ce projet sont les suivants :
 # Analyse / Conception
 ## Concept
 
+### MCD
+
+![Modele Conceptuelle de données créer avec draw.IO](img/MCD.jpg)
+
 ### MLD
 
-### MCD
+![Modele logique de données générer avec DBeaver 24.0.4.202405051837](img/MLD.png)
+Modele logique de données générer avec DBeaver 24.0.4.202405051837
 
 ### Maquette Frontend
 #### Acceuil
@@ -30,8 +35,12 @@ Les objectifs de ce projet sont les suivants :
 La maquette de la page d'acceuil du site
 
 #### Création d'un nouveau board (pop-up)
-![La popup qui permet de créer un nouveau board kanban](img/maquette/popupCreation.png)
+![La popup qui permet de créer un nouveau board kanban](img/maquette/popupCreationKanban.png)
 La popup qui permet de créer un nouveau board kanban
+
+#### Création d'une nouvelle tâche (pop-up)
+![La popup qui permet de créer une nouvelle tâche dans le board kanban](img/maquette/popupCreationTache.png)
+La popup qui permet de créer une nouvelle tâche dans le board kanban 
 
 #### L'aperçu du board kanban 
 ![le board kanban avec les tache que l'on peut déplacer](img/maquette/KanbanBoard.png)
@@ -98,6 +107,7 @@ https://medium.com/paysafe-bulgaria/springboot-dto-validation-good-practices-and
 https://stackoverflow.com/questions/4094126/how-to-add-border-radius-on-table-row
 https://stackoverflow.com/questions/3825990/http-response-code-for-post-when-resource-already-exists
 https://stackoverflow.com/questions/42664974/how-to-pass-data-to-dialog-of-angular-material-2
+https://app.diagrams.net/
 
 ## Bibliographie
 

@@ -45,3 +45,8 @@
 |               |                 |       | descripition ou le titre et trop grand le css afficher pas             |                                                  |
 |               |                 |       | correctement le texte                                                  |                                                  |
 |               |                 | 1h    | Ajout de la page de création des tâches + suppression de la tâche      |                                                  |
+| 16 Mai 2024   | 5.25h           | 0.25h | Mise a jour des maquettes                                              |                                                  |
+|               |                 | 0.25h | Test simple de l'application                                           |                                                  |
+|               |                 | 0.5h  | Génération MLD                                                         |                                                  |
+|               |                 | 0.75h | Création MCD                                                           |                                                  |
+|               |                 | 0.25h | Visite de l’expert M. Melly                                            |                                                  |
