@@ -51,3 +51,9 @@
 |               |                 | 0.25h | Visite de l’expert M. Melly                                            |                                                  |
 |               |                 | 2.5h  | Mise a jour de la planification réel                                   |                                                  |
 |               |                 | 0.75h | Mise a jour de la planification réel                                   |                                                  |
+| 17 Mai 2024   | 6.75h           | 2.5h  | Création d'un excel pour des tests manuelle de l'interface frontend    |                                                  |
+|               |                 | 1h    | Compréhension et lecture de rapport du template et des critère         |                                                  |
+|               |                 |       | d'évalutation tpi                                                      |                                                  |
+|               |                 | 0.75h | Rédaction de la Structure de l'application dans la doc                 |                                                  |
+|               |                 | 2.5h  | Rédaction de l'entièreter des fichiers + une description pour chaque   |                                                  |
+|               |                 |       | fichier/dossier                                                        |                                                  |

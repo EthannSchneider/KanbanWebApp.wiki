@@ -68,18 +68,184 @@ Les tests manuels seront réalisés sur le frontend développé en Angular. Ils 
 ## Planification
 
 ## Dossier de conception
-### Logiciels
+### Structure de l'application
+L'application est structurée selon le modèle MVC, avec deux parties principales : le backend en Java Spring Boot (Modèle, Controlleur) et le frontend en Angular (Vue). Cette structure permet de séparer les préoccupations, facilitant ainsi la maintenance et l'évolutivité du projet.
+
+#### Backend
+Le backend est développé en Java Spring Boot, un framework Java populaire pour le développement d'applications web. Il suit une architecture RESTful pour la gestion des requêtes HTTP. Les principales composantes du backend sont les suivantes :
+- **Modèle** : Les classes de modèle représentant les entités de l'application, telles que Kanban et Task.
+- **Contrôleur** : Les contrôleurs REST pour gérer les requêtes HTTP et les réponses, tels que KanbanController et TaskController.
+- **Service** : Les services pour la logique métier, tels que KanbanService et TaskService. 
+- **Repository** : Les interfaces de repository pour l'accès aux données, tels que KanbanRepository et TaskRepository.
+- **DTO** : Les Data Transfer Objects (DTO) pour les échanges de données, tels que CreateKanbanDTO et CreateTaskDTO.
+- **Exception** : Les classes d'exception pour la gestion des erreurs, telles que KanbanException et TaskException.
+- **Configuration** : Les classes de configuration pour Spring, telles que BeanConfiguration et WebConfig.
+
+#### Frontend
+Le frontend est développé en Angular, un framework de développement web populaire. Il suit une architecture modulaire pour organiser les composants, les services et les modules de l'application. J'ai structuré l'application frontend en plusieurs modules pour séparer les fonctionnalités et les composants. Les principaux modules et composants sont les suivants :
+- **App** : Module racine de l'application avec le composant principal et le routage.
+  - **@Core** : Module central avec des composants et services partagés.
+    - **Component** : Composants centraux tels que board-backlog, create-a-board et create-a-task.
+    - **Service** : Services centraux tels que kanban.service et task.service.
+    - **Utils** : Services utilitaires tels que string-utils.service.
+  - **Home** : Composant pour la page d'accueil.
+  - **Kanban** : Module pour la fonctionnalité du tableau Kanban.
+    - **Backlog** : Composant pour la vue du backlog.
+    - **Board** : Composant pour la vue du tableau.
+    - **Settings** : Composant pour la vue des paramètres du tableau kanban.
+    - **Task-Details** : Composant pour afficher les détails d'une tâche.
+
+# Réalisation
+## Dossier de réalisation
+### Logiciels utilisés
 - Visual Studio Code 1.89.0 (Universal)
 - Spring boot 3.2.2
+- Apache Maven 3.9.6
 - Java 17.0.10 2024-01-16
   - Maven 3.9.6
 - Angular 17.3.6
   - NodeJS 21.6.2
   - NPM 10.5.0
 - DBeaber 24.0.4.202405051837
+- Draw.IO
+- Git 2.39.3 (Apple Git-145)
 
-# Réalisation
-## Dossier de réalisation
+### Arborescense de fichiers
+
+```
+.
+├── README.md: Un fichier markdown fournissant une vue d'ensemble du projet, y compris les instructions d'installation, d'utilisation et d'autres informations pertinentes.
+|
+├── pom.xml: Le fichier Project Object Model pour Apache Maven, contenant les détails de configuration, les dépendances et les instructions de build pour le projet Java.
+|
+└── src: Le répertoire est divisé en deux parties principales : main et test.
+    |
+    ├── main: Contient le code source principal de l'application. (java, angular et resources)
+    |   |
+    │   ├── angular: Contient l'application front-end Angular.
+    │   │   |
+    │   │   ├── angular.json: Fichier de configuration pour Angular CLI, définissant les paramètres du projet et les configurations de build.
+    │   │   ├── package-lock.json: Fichier généré automatiquement qui enregistre les versions exactes des dépendances NPM installées.
+    │   │   ├── package.json: Fichier de configuration pour le projet Angular, listant les dépendances, les scripts et les métadonnées.
+    │   │   ├── proxy.conf.json: Fichier de configuration pour configurer un proxy afin de rediriger les appels API pendant le développement.
+    │   │   ├── src: Contient le code source de l'application Angular.
+    │   │   │   ├── app: Contient les composants, modules, services et utilitaires spécifiques à l'application.
+    │   │   │   │   ├── @core: Module central avec des composants et services partagés.
+    │   │   │   │   │   ├── component: Répertoire pour les composants centraux.
+    │   │   │   │   │   │   ├── board-backlog: Composant pour afficher le backlog du tableau.
+    │   │   │   │   │   │   │   ├── board-backlog.component.html: Template HTML pour le composant board-backlog.
+    │   │   │   │   │   │   │   ├── board-backlog.component.scss: Feuille de style pour le composant board-backlog.
+    │   │   │   │   │   │   │   ├── board-backlog.component.ts: Fichier TypeScript pour le composant board-backlog.
+    │   │   │   │   │   │   │   └── board-backlog.module.ts: Fichier de définition du module pour le composant board-backlog.
+    │   │   │   │   │   │   ├── create-a-board: Composant pour créer un nouveau tableau.
+    │   │   │   │   │   │   │   ├── create-a-board.component.html: Template HTML pour le composant create-a-board.
+    │   │   │   │   │   │   │   ├── create-a-board.component.scss: Feuille de style pour le composant create-a-board.
+    │   │   │   │   │   │   │   └── create-a-board.component.ts: Fichier TypeScript pour le composant create-a-board.
+    │   │   │   │   │   │   └── create-a-task: Composant pour créer une nouvelle tâche.
+    │   │   │   │   │   │       ├── create-a-task.component.html: Template HTML pour le composant create-a-task.
+    │   │   │   │   │   │       ├── create-a-task.component.scss: Feuille de style pour le composant create-a-task.
+    │   │   │   │   │   │       └── create-a-task.component.ts: Fichier TypeScript pour le composant create-a-task.
+    │   │   │   │   │   ├── core.module.ts: Fichier de définition du module central.
+    │   │   │   │   │   ├── service: Répertoire pour les services centraux.
+    │   │   │   │   │   │   ├── kanban.service.ts: Service pour gérer les opérations liées à Kanban.
+    │   │   │   │   │   │   └── task.service.ts: Service pour gérer les opérations liées aux tâches.
+    │   │   │   │   │   └── utils: Services utilitaires.
+    │   │   │   │   │       └── string-utils.service.ts: Service pour les fonctions utilitaires de manipulation de chaînes de caractères.
+    │   │   │   │   ├── app-routing.module.ts: Module de routage pour l'application Angular.
+    │   │   │   │   ├── app.component.html: Template HTML pour le composant racine de l'application.
+    │   │   │   │   ├── app.component.scss: Feuille de style pour le composant racine de l'application.
+    │   │   │   │   ├── app.component.ts: Fichier TypeScript pour le composant racine de l'application.
+    │   │   │   │   ├── app.module.ts: Fichier de définition du module racine.
+    │   │   │   │   ├── home: Composant pour la page d'accueil.
+    │   │   │   │   │   ├── home.component.html: Template HTML pour le composant home.
+    │   │   │   │   │   ├── home.component.scss: Feuille de style pour le composant home.
+    │   │   │   │   │   ├── home.component.ts: Fichier TypeScript pour le composant home.
+    │   │   │   │   │   └── home.module.ts: Fichier de définition du module pour le composant home.
+    │   │   │   │   └── kanban: Module et composants liés à la fonctionnalité du tableau Kanban.
+    │   │   │   │       ├── backlog: Composant pour la vue du backlog.
+    │   │   │   │       │   ├── backlog.component.html: Template HTML pour le composant backlog.
+    │   │   │   │       │   ├── backlog.component.scss: Feuille de style pour le composant backlog.
+    │   │   │   │       │   └── backlog.component.ts: Fichier TypeScript pour le composant backlog.
+    │   │   │   │       ├── board: Composant pour la vue du tableau.
+    │   │   │   │       │   ├── board.component.html: Template HTML pour le composant board.
+    │   │   │   │       │   ├── board.component.scss: Feuille de style pour le composant board.
+    │   │   │   │       │   └── board.component.ts: Fichier TypeScript pour le composant board.
+    │   │   │   │       ├── kanban-routing.module.ts: Module de routage pour le module Kanban.
+    │   │   │   │       ├── kanban.module.ts: Fichier de définition du module pour Kanban.
+    │   │   │   │       ├── settings: Composant pour la vue des paramètres.
+    │   │   │   │       │   ├── settings.component.html: Template HTML pour le composant settings.
+    │   │   │   │       │   ├── settings.component.scss: Feuille de style pour le composant settings.
+    │   │   │   │       │   └── settings.component.ts: Fichier TypeScript pour le composant settings.
+    │   │   │   │       └── task-details: Composant pour afficher les détails d'une tâche.
+    │   │   │   │           ├── task-details.component.html: Template HTML pour le composant task-details.
+    │   │   │   │           ├── task-details.component.scss: Feuille de style pour le composant task-details.
+    │   │   │   │           └── task-details.component.ts: Fichier TypeScript pour le composant task-details.
+    │   │   │   ├── assets: Répertoire pour les ressources statiques telles que les images, les polices, etc.
+    │   │   │   ├── index.html: Le fichier HTML principal qui charge l'application Angular.
+    │   │   │   ├── main.ts: Le point d'entrée principal pour l'application Angular.
+    │   │   │   └── styles.scss: Styles globaux pour l'application Angular.
+    │   │   ├── tsconfig.app.json: Fichier de configuration TypeScript pour l'application Angular.
+    │   │   ├── tsconfig.json: Fichier de configuration TypeScript de base.
+    │   │   └── tsconfig.spec.json: Fichier de configuration TypeScript pour les tests.
+    │   ├── java: Contient l'application backend Java.
+    │   │   └── ch: Package de base pour l'application backend.
+    │   │       └── ethann: *
+    │   │           └── tpi: *
+    │   │               ├── KanbanWebApplication.java: Classe principale pour exécuter l'application Spring Boot.
+    │   │               ├── configuration: Contient les classes de configuration.
+    │   │               │   ├── BeanConfiguration.java: Classe de configuration pour les beans Spring.
+    │   │               │   └── WebConfig.java: Classe de configuration web.
+    │   │               ├── controller: Contient les contrôleurs REST pour gérer les requêtes HTTP.
+    │   │               │   ├── KanbanController.java: Contrôleur pour les endpoints liés à Kanban.
+    │   │               │   └── TaskController.java: Contrôleur pour les endpoints liés aux tâches.
+    │   │               ├── dto: Contient les Data Transfer Objects (DTO) pour les échanges de données.
+    │   │               │   ├── CreateKanbanDTO.java: DTO pour la création d'un Kanban.
+    │   │               │   ├── CreateTaskDTO.java: DTO pour la création d'une tâche.
+    │   │               │   ├── UpdateKanbanDTO.java: DTO pour la mise à jour d'un Kanban.
+    │   │               │   └── UpdateTaskDTO.java: DTO pour la mise à jour d'une tâche.
+    │   │               ├── excpetion: Contient les classes d'exception pour la gestion des erreurs.
+    │   │               │   ├── Kanban: Package pour les exceptions liées à Kanban.
+    │   │               │   │   ├── KanbanAlreadyExistException.java: Exception pour Kanban existant déjà.
+    │   │               │   │   ├── KanbanException.java: Exception générale pour Kanban.
+    │   │               │   │   └── KanbanNotFoundException.java: Exception pour Kanban introuvable.
+    │   │               │   ├── KanbanApplicationExcpetion.java: Exception générale pour l'application.
+    │   │               │   └── Task: Package pour les exceptions liées aux tâches.
+    │   │               │       ├── TaskAlreadyExistException.java: Exception pour tâche existant déjà.
+    │   │               │       ├── TaskException.java: Exception générale pour tâche.
+    │   │               │       └── TaskNotFoundException.java: Exception pour tâche introuvable.
+    │   │               ├── model: Contient les classes de modèle pour les entités de l'application.
+    │   │               │   ├── Kanban.java: Classe de modèle pour Kanban.
+    │   │               │   └── Task.java: Classe de modèle pour Task.
+    │   │               ├── projection: Contient les projections pour les requêtes de projection.
+    │   │               │   ├── KanbanProjection.java: Projection pour Kanban.
+    │   │               │   └── TaskProjection.java: Projection pour Task.
+    │   │               ├── repository: Contient les interfaces de repository pour l'accès aux données.
+    │   │               │   ├── KanbanRepository.java: Interface de repository pour Kanban.
+    │   │               │   └── TaskRepository.java: Interface de repository pour Task.
+    │   │               └── service: Contient les services pour la logique métier.
+    │   │                   ├── KanbanService.java: Interface pour le service Kanban.
+    │   │                   ├── TaskService.java: Interface pour le service Task.
+    │   │                   └── impl: Implémentations des services.
+    │   │                       ├── DefaultKanbanService.java: Implémentation par défaut du service Kanban.
+    │   │                       └── DefaultTaskService.java: Implémentation par défaut du service Task.
+    │   └── resources: Contient les ressources statiques et les fichiers de configuration.
+    │       ├── application-test.yml: Fichier de configuration pour les tests.
+    │       └── application.yml: Fichier de configuration principal pour l'application.
+    └── test: Contient les tests unitaires Java.
+        └── java: *
+            └── ch: *
+                └── ethann: *
+                    └── tpi: *
+                        ├── KanbanWebApplicationTest.java: Test pour l'application Spring Boot.
+                        ├── controller: Contient les classes de test pour les contrôleurs.
+                        │   ├── KanbanControllerTest.java: Test pour le contrôleur Kanban.
+                        │   └── TaskControllerTest.java: Test pour le contrôleur Task.
+                        └── service: Contient les classes de test pour les services.
+                            ├── KanbanServiceTest.java: Test pour le service Kanban.
+                            └── TaskServiceTest.java: Test pour le service Task.
+
+43 directories, 82 files
+```
 
 ## Description des tests effectués
 
