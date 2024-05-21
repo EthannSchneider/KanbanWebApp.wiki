@@ -95,6 +95,30 @@ Le frontend est développé en Angular, un framework de développement web popul
     - **Settings** : Composant pour la vue des paramètres du tableau kanban.
     - **Task-Details** : Composant pour afficher les détails d'une tâche.
 
+
+#### Contrôlleur Backend
+- **KanbanController** : Contrôleur pour les endpoints liés à Kanban.
+  - GET **/api/kanban** : Retourne la liste des kanban.
+  - POST **/api/kanban** : Crée un nouveau kanban.
+  - GET **/api/kanban/{kanbanName}** : Retourne un kanban par son noms.
+  - PATCH **/api/kanban/{kanbanName}** : Met à jour un kanban.
+  - DELETE **/api/kanban/{kanbanName}** : Supprime un kanban.
+- **TaskController** : Contrôleur pour les endpoints liés aux tâches.
+  - GET **/api/kanban/{kanbanName}/task** : Retourne la liste des tâches d'un kanban.
+  - POST **/api/kanban/{kanbanName}/task** : Crée une nouvelle tâche dans un kanban.
+  - GET **/api/kanban/{kanbanName}/task/{taskName}** : Retourne une tâche par son nom.
+  - PATCH **/api/kanban/{kanbanName}/task/{taskName}** : Met à jour une tâche.
+  - DELETE **/api/kanban/{kanbanName}/task/{taskName}** : Supprime une tâche.
+
+#### Exceptions Backend
+- **KanbanApplicationExcpetion**: Exception générale pour l'application.
+  - **KanbanException** : Exception générale pour Kanban.
+    - 409 **KanbanAlreadyExistException** : Exception pour Kanban existant déjà.
+    - 404 **KanbanNotFoundException** : Exception pour Kanban introuvable.
+  - **TaskException** : Exception générale pour Task.
+    - 409 **TaskAlreadyExistException** : Exception pour tâche existant déjà.
+    - 404 **TaskNotFoundException** : Exception pour tâche introuvable.
+
 # Réalisation
 ## Dossier de réalisation
 ### Logiciels utilisés
@@ -238,11 +262,11 @@ Le frontend est développé en Angular, un framework de développement web popul
                     └── tpi: *
                         ├── KanbanWebApplicationTest.java: Test pour l'application Spring Boot.
                         ├── controller: Contient les classes de test pour les contrôleurs.
-                        │   ├── KanbanControllerTest.java: Test pour le contrôleur Kanban.
-                        │   └── TaskControllerTest.java: Test pour le contrôleur Task.
+                        │   ├── KanbanControllerTest.java: Test unitaire pour le contrôleur Kanban.
+                        │   └── TaskControllerTest.java: Test unitaire pour le contrôleur Task.
                         └── service: Contient les classes de test pour les services.
-                            ├── KanbanServiceTest.java: Test pour le service Kanban.
-                            └── TaskServiceTest.java: Test pour le service Task.
+                            ├── KanbanServiceTest.java: Test unitaire pour le service Kanban.
+                            └── TaskServiceTest.java: Test unitaire pour le service Task.
 
 43 directories, 82 files
 ```
