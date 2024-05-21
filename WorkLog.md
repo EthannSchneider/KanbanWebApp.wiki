@@ -54,8 +54,11 @@
 | 17 Mai 2024   | 7h10            | 2h40  | Création d'un excel pour des tests manuelle de l'interface frontend    |                                                  |
 |               |                 | 1h    | Compréhension et lecture de rapport du template et des critère         |                                                  |
 |               |                 |       | d'évalutation tpi                                                      |                                                  |
-|               |                 | 1h    | Rédaction de la Structure de l'application dans la doc                  |                                                  |
+|               |                 | 1h    | Rédaction de la Structure de l'application dans la doc                 |                                                  |
 |               |                 | 2h30  | Rédaction de l'entièreter des fichiers + une description pour chaque   |                                                  |
 |               |                 |       | fichier/dossier                                                        |                                                  |
 | 21 Mai 2024   | 6h20            | 1h    | Documentation controlleur exception backend                            |                                                  |
-|               |                 | 30m   | Corrections des heures du journal de travaille                          |                                                  |
+|               |                 | 30m   | Corrections des heures du journal de travaille                         |                                                  |
+|               |                 | 30m   | écriture du Manuelle de déploiement                                    |                                                  |
+|               |                 | 2h    | Recherche sur docker pour voir si c'est utile a expliqué dans mon      |                                                  |
+|               |                 |       | mannuelle de déploiement                                               |                                                  |

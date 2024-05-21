@@ -139,15 +139,10 @@ Le frontend est développé en Angular, un framework de développement web popul
 ```
 .
 ├── README.md: Un fichier markdown fournissant une vue d'ensemble du projet, y compris les instructions d'installation, d'utilisation et d'autres informations pertinentes.
-|
 ├── pom.xml: Le fichier Project Object Model pour Apache Maven, contenant les détails de configuration, les dépendances et les instructions de build pour le projet Java.
-|
 └── src: Le répertoire est divisé en deux parties principales : main et test.
-    |
     ├── main: Contient le code source principal de l'application. (java, angular et resources)
-    |   |
     │   ├── angular: Contient l'application front-end Angular.
-    │   │   |
     │   │   ├── angular.json: Fichier de configuration pour Angular CLI, définissant les paramètres du projet et les configurations de build.
     │   │   ├── package-lock.json: Fichier généré automatiquement qui enregistre les versions exactes des dépendances NPM installées.
     │   │   ├── package.json: Fichier de configuration pour le projet Angular, listant les dépendances, les scripts et les métadonnées.
@@ -205,6 +200,7 @@ Le frontend est développé en Angular, un framework de développement web popul
     │   │   │   │           ├── task-details.component.scss: Feuille de style pour le composant task-details.
     │   │   │   │           └── task-details.component.ts: Fichier TypeScript pour le composant task-details.
     │   │   │   ├── assets: Répertoire pour les ressources statiques telles que les images, les polices, etc.
+    │   │   │   ├── favicon.ico: L'Icon de l'application Angular.
     │   │   │   ├── index.html: Le fichier HTML principal qui charge l'application Angular.
     │   │   │   ├── main.ts: Le point d'entrée principal pour l'application Angular.
     │   │   │   └── styles.scss: Styles globaux pour l'application Angular.
