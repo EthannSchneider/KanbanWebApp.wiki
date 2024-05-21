@@ -58,7 +58,11 @@
 |               |                 | 2h30  | Rédaction de l'entièreter des fichiers + une description pour chaque   |                                                  |
 |               |                 |       | fichier/dossier                                                        |                                                  |
 | 21 Mai 2024   | 6h20            | 1h    | Documentation controlleur exception backend                            |                                                  |
-|               |                 | 30m   | Corrections des heures du journal de travaille                         |                                                  |
-|               |                 | 30m   | écriture du Manuelle de déploiement                                    |                                                  |
-|               |                 | 2h    | Recherche sur docker pour voir si c'est utile a expliqué dans mon      |                                                  |
+|               |                 | 1h    | Corrections des heures du journal de travaille                         |                                                  |
+|               |                 | 30m   | écriture du Manuel de déploiement                                      |                                                  |
+|               |                 | 2h30  | Recherche sur docker pour voir si c'est utile a expliqué dans mon      |                                                  |
 |               |                 |       | mannuelle de déploiement                                               |                                                  |
+|               |                 | 20m   | Rédaction mail pour M. Wyssa quelque question sur le manuel de         |                                                  |
+|               |                 |       | déploiement                                                            |                                                  |
+|               |                 | 30m   | Correction de bug sur l'application + ajout d'un icon frontend favicon |                                                  |
+|               |                 | 30m   | Test de déploiement avec mon manuel sur un serveur personelle          |                                                  |
