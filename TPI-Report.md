@@ -276,7 +276,6 @@ Test unitaire réaliser pour tester les controlleurs
 Test unitaire réaliser pour tester les services
 
 ### Tests Manuels (Frontend)
-
 #### Nathan 
 
 ![Test réaliser par Nathan Chauveau un de mes camarades de classe](img/test/manuel/Nathan%201.png)
@@ -291,7 +290,11 @@ Test réaliser par Romain Humbert-Droz-Laurent un de mes camarades de classe
 
 ## Erreurs restantes
 
+Je n'ai pas rencontré de problèmes majeurs dans le fonctionnement de mon application, mais j'ai reçu de nombreux commentaires concernant le choix des couleurs et le design général de celle-ci. Les utilisateurs ont exprimé des réserves et des suggestions sur l'esthétique et l'ergonomie de l'interface, ce qui indique qu'il y a peut-être un besoin d'amélioration dans ces aspects visuels pour offrir une meilleure expérience utilisateur.
+
 ## Liste des documents fournis
+
+
 
 # Conclusions
  
@@ -313,6 +316,7 @@ https://stackoverflow.com/questions/3825990/http-response-code-for-post-when-res
 https://stackoverflow.com/questions/42664974/how-to-pass-data-to-dialog-of-angular-material-2
 https://app.diagrams.net/
 https://dbeaver.io/
+https://regex101.com/
 
 ## Bibliographie
 

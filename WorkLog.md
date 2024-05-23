@@ -68,14 +68,17 @@
 |               |                 | 30m   | Test de déploiement avec mon manuel sur un serveur personelle          |                                                  |
 | 23 Mai 2024   | 5h30            | 15m   | Discution M. Ithurbide                                                 |                                                  |
 |               |                 | 30m   | Correction test case frontend manuel                                   |                                                  |
-|               |                 | 40m   | Réalisation de test pour Nathan Chauveau un de mes camarades de classe |                                                  |
+|               |                 | 1h    | Réalisation de test pour Nathan Chauveau un de mes camarades de classe |                                                  |
 |               |                 |       | j'ai executé ses tests manuels en échange e il executais les miens     |                                                  |
-|               |                 | 20m   | Romain Humbert-Droz-Laurent a également executé mes test manuelle      | Aucune de mes testeurs n'a trouvé de bug         |
+|               |                 | 40m   | Romain Humbert-Droz-Laurent a également executé mes test manuelle      | Aucune de mes testeurs n'a trouvé de bug         |
 |               |                 |       |                                                                        | néanmoint j'en ai trouver un avec les système    |
 |               |                 |       |                                                                        | de mise a jour de la description pour les boards |
 |               |                 |       |                                                                        | et les tâches si s'étais vide la description ne  |
 |               |                 |       |                                                                        | se mettais pas a jour. j'ai réglé les problome   |
 |               |                 |       |                                                                        | aussi vite que possible.                         |
 |               |                 | 20m   | je les éguillé pour execté mes tests                                   |                                                  |
-|               |                 | 30m   | écriture et mise en place des photos dans la Description des           |                                                  |
+|               |                 | 45m   | écriture et mise en place des photos dans la Description des           |                                                  |
 |               |                 |       | tests effectués                                                        |                                                  |
+|               |                 | 1h    | Fix d'un problème avec le board si le nom étais trop long ça changer   |                                                  |
+|               |                 |       | pas de colone                                                          |                                                  |
+|               |                 | 1h    | écriture des erreurs restantes                                         |                                                  |
