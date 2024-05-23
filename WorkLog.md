@@ -66,3 +66,5 @@
 |               |                 |       | déploiement                                                            |                                                  |
 |               |                 | 30m   | Correction de bug sur l'application + ajout d'un icon frontend favicon |                                                  |
 |               |                 | 30m   | Test de déploiement avec mon manuel sur un serveur personelle          |                                                  |
+| 23 Mai 2024   | 5h30            | 15m   | Discution M. Ithurbide                                                 |                                                  |
+|               |                 | 15m   | Correction test case frontend manuel                                   |                                                  |

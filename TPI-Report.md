@@ -268,6 +268,26 @@ Le frontend est développé en Angular, un framework de développement web popul
 ```
 
 ## Description des tests effectués
+### Tests Unitaires (Backend)
+
+![Test unitaire réaliser pour tester les controlleurs](img/test/unitaire/controller.png)
+Test unitaire réaliser pour tester les controlleurs
+![Test unitaire réaliser pour tester les services](img/test/unitaire/service.png)
+Test unitaire réaliser pour tester les services
+
+### Tests Manuels (Frontend)
+
+#### Nathan 
+
+![Test réaliser par Nathan Chauveau un de mes camarades de classe](img/test/manuel/Nathan%201.png)
+![Test réaliser par Nathan Chauveau un de mes camarades de classe](img/test/manuel/Nathan%202.png)
+Test réaliser par Nathan Chauveau un de mes camarades de classe
+
+#### Romain 
+
+![Test réaliser par Romain Humbert-Droz-Laurent un de mes camarades de classe](img/test/manuel/Nathan%201.png)
+![Test réaliser par Romain Humbert-Droz-Laurent un de mes camarades de classe](img/test/manuel/Nathan%202.png)
+Test réaliser par Romain Humbert-Droz-Laurent un de mes camarades de classe
 
 ## Erreurs restantes
 
