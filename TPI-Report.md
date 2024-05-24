@@ -41,8 +41,12 @@
   - [Liste des documents fournis](#liste-des-documents-fournis)
     - [Autres documents du projet](#autres-documents-du-projet)
 - [Conclusions](#conclusions)
+  - [Points positifs](#points-positifs)
+  - [Points négatifs](#points-négatifs)
+  - [Difficultés](#difficultés)
+  - [Améliorations possibles](#améliorations-possibles)
 - [Annexes](#annexes)
-  - [Résumé du rapport du TPI¨](#résumé-du-rapport-du-tpi)
+  - [Résumé du rapport du TPI](#résumé-du-rapport-du-tpi)
   - [Sources](#sources)
     - [Angular](#angular)
     - [Java](#java)
@@ -408,8 +412,41 @@ Documents fournis avec le produit :
 
 # Conclusions
 
+En Conclusion, tous les objectifs qui avaient été fixés ont été atteints dans le temps qui a été mis à disposition. Le projet a été réalisé en respectant les délais et les exigences. L'application fonctionne correctement et offre une expérience utilisateur satisfaisante. Les tests unitaires et manuels ont permis de valider le bon fonctionnement de l'application et d'identifier les erreurs restantes. La planification a été assez bien suivie avec un peu d'avance sur la réalisation. Il y a quand même eu 1 point qui a pris plus de temps que prévu :
+- La réalisation de la partie frontend a pris plus de temps que prévu, en raison d'une mauvaise analyse du temps nécessaire pour la réalisation de certaines fonctionnalités pars rapport au backend.
+
+## Points positifs
+
+- Respect des délais et des exigences du projet.
+- Application fonctionnelle.
+- Le Drag&Drop des tâches sur le board kanban fonctionne correctement.
+- Tests unitaires et manuels pour valider le bon fonctionnement.
+- Planification et suivi du projet avec la méthodologie Kanban.
+
+## Points négatifs
+
+- Temps de développement plus long que prévu pour la partie frontend.
+- Les choix de couleur et le design général de l'application sont critiqués par les testeurs. 
+- La tâche de réalisation du système de déplacement entre les tâches (Drag&Drop) a étais faite avant le réalisation de la création de la tâche par rapport a la planification initiale détaillé.
+
+## Difficultés
+
+- La partie du board avec les tâches qui se deplace (Drag&Drop) m'a demander une réflexion plus longue que prévu pour la réalisation de la partie frontend.
+- Problème de dépendance avec la librairie material qui me permettait de faire des pop-up pour la création de tâche et de board. Ce qui a demander une réflexion plus longue pour la réalisation de la partie frontend.
+- Aucun de mes testeurs n'a eu de problème pour utiliser l'application, mais j'ai personnelement rencontré des problème lors de test personnel.
+
+## Améliorations possibles
+
+- Amélioration du design et de l'ergonomie de l'application.
+- Ajout d'une confirmation lors de la suppressions d'un board ou d'une tâches.
+- Ajout de fonctionnalités de colone sur le board personnalisable.
+- Ajout d'une gestion des utilisateurs avec des rôles et des permissions.
+- Ajout de fonctionnalités avancées telles que des notifications en temps réel et des commentaires sur les tâches.
+- Ajout de fonctionnalités de recherche et de filtrage pour faciliter la navigation dans l'application.
+- Ajout de fonctionnalités de reporting et de suivi pour analyser les performances et les tendances des projets.
+
 # Annexes
-## Résumé du rapport du TPI¨
+## Résumé du rapport du TPI
 
 ## Sources
 ### Angular
@@ -456,6 +493,7 @@ https://regex101.com/
 ## Glossaire
 
 - **Kanban** : La méthode Kanban est une technique de gestion visuelle des projets qui utilise des tableaux pour représenter les tâches à réaliser, en cours et terminées. Cette méthode est largement utilisée dans le domaine de la gestion de projets et de la production, notamment dans les environnements Agile.
+- **Agile (Méthodologie)** : L'Agilité est une approche itérative et incrémentale du développement logiciel qui met l'accent sur la collaboration, la flexibilité et la réactivité aux changements. Les méthodologies Agile, telles que Scrum et Kanban, visent à améliorer la qualité, la productivité et la satisfaction des clients en favorisant une approche itérative et collaborative du développement.
 - **MVC** : Modèle-Vue-Contrôleur, un modèle d'architecture logicielle qui sépare les données (Modèle), la présentation (Vue) et la logique de contrôle (Contrôleur) dans une application.
   - **Modèle** : Le modèle représente les données et la logique métier d'une application. Il est responsable de la gestion des données, des opérations CRUD (Create, Read, Update, Delete) et de la validation des données.
   - **Vue** : Une vue est une interface utilisateur graphique qui affiche les données et les éléments interactifs d'une application. Elle est responsable de la présentation des données, de la collecte des entrées utilisateur et de l'affichage des résultats des opérations.
@@ -463,6 +501,8 @@ https://regex101.com/
 - **Spring** : Un framework Java populaire pour le développement d'applications d'entreprise. Il offre une architecture modulaire, des fonctionnalités de sécurité avancées et une intégration transparente avec d'autres technologies Java.
 - **REST API** : Une interface de programmation d'application basée sur les principes REST pour l'accès aux ressources et la manipulation des données. Elle utilise des méthodes HTTP standard telles que GET, POST, PUT et DELETE pour les opérations CRUD.
 - **Spring Boot** : Spring Boot est un framework open source basé sur Java qui simplifie considérablement le développement et la mise en déploiement d'applications autonomes, évolutives et fiables. Il s'appuie sur le puissant framework Spring, offrant une expérience de développement exceptionnellement productive grâce à l'utilisation d'outils dits « opinionated », c'est-à-dire qui proposent des solutions par défaut judicieuses et configurables.
+- **HTTP** : Hypertext Transfer Protocol, un protocole de communication utilisé pour transférer des données sur le Web. Il définit les méthodes de requête, les codes de statut et les en-têtes pour la communication entre les clients et les serveurs.
+- **CRUD** : Create, Read, Update, Delete, les opérations de base pour la gestion des données dans une application. Elles correspondent aux actions de création, de lecture, de mise à jour et de suppression des données.
 - **Projection** : Une requête de projection est une requête qui renvoie une vue partielle ou transformée des données d'une entité. Elle permet de sélectionner uniquement les champs nécessaires et d'éviter le surchargement des données.
 - **Exception** : Une exception est un événement anormal ou une erreur qui se produit pendant l'exécution d'un programme. Les exceptions sont utilisées pour gérer les erreurs, les conditions exceptionnelles et les situations imprévues dans une application.
 - **Repository** : Un repository est un composant de Spring Data qui fournit des méthodes pour accéder et manipuler les données d'une entité. Il encapsule les opérations CRUD (Create, Read, Update, Delete) et fournit des méthodes de requête personnalisées pour interagir avec la base de données.
