@@ -198,6 +198,8 @@ Le frontend est développé en Angular, un framework de développement web popul
 
 #### Contrôlleur Backend
 
+Lorsque le serveur est lancé l'url **/api/docs/ui** où **/api/docs/swagger-ui/index.html** permet d'accéder à la documentation swagger de l'API et l'url **/api/docs** contient un fichier JSON OpenAPI qui liste les requête possible. Les contrôleurs REST pour gérer les requêtes HTTP sont les suivants :
+
 - **KanbanController** : Contrôleur pour les endpoints liés à Kanban.
   - GET **/api/kanban** : Retourne la liste des kanban.
   - POST **/api/kanban** : Crée un nouveau kanban.
@@ -225,17 +227,16 @@ Le frontend est développé en Angular, un framework de développement web popul
 ## Dossier de réalisation
 ### Technologies utilisées
 
-- Visual Studio Code 1.89.0 (Universal)
-- Spring boot 3.2.2
-- Apache Maven 3.9.6
-- Java 17.0.10 2024-01-16
-  - Maven 3.9.6
-- Angular 17.3.6
-  - NodeJS 21.6.2
-  - NPM 10.5.0
-- DBeaber 24.0.4.202405051837
-- Draw.IO
-- Git 2.39.3 (Apple Git-145)
+- **Visual Studio Code** 1.89.0 (Universal)
+- **Spring boot** 3.2.2
+- **Apache Maven** 3.9.6
+- **Java** 17.0.10 2024-01-16
+  - **Maven** 3.9.6
+- **Apache Derby** 10.14.2.0
+- **Angular** 17.3.6
+  - **NodeJS** 21.6.2
+  - **NPM** 10.5.0
+- **Git 2.39.3** (Apple Git-145)
 
 ### Arborescense de fichiers
 
@@ -526,6 +527,11 @@ https://regex101.com/
 - **TypeScript** : Un sur-ensemble de JavaScript qui ajoute des fonctionnalités de typage statique et de programmation orientée objet au langage. Il est largement utilisé dans le développement d'applications Angular pour améliorer la productivité et la qualité du code.
 - **Java** : Un langage de programmation orienté objet largement utilisé pour le développement d'applications web, mobiles et d'entreprise. Il est connu pour sa portabilité, sa fiabilité et sa performance.
 - **Bean** : Un objet Java qui est instancié, assemblé et géré par un conteneur IoC (Inversion of Control) tel que Spring. Les beans sont des composants réutilisables qui encapsulent la logique métier, les données et les services d'une application.
+- **Drag&Drop** : Une fonctionnalité qui permet de déplacer des éléments d'une interface utilisateur en les faisant glisser et en les déposant à un nouvel emplacement. Elle est largement utilisée dans les applications web pour organiser, trier et réorganiser les éléments de l'interface utilisateur.
+- **JSON** : JavaScript Object Notation, un format de données léger et lisible par l'homme pour l'échange de données. Il est largement utilisé dans les applications web pour représenter les objets, les tableaux et les valeurs de manière structurée.
+- **OpenApi** : Une spécification de description d'API pour définir et documenter les API RESTful. Elle permet de décrire les ressources, les opérations, les paramètres et les réponses des API de manière standardisée et lisible par machine.
+- **Swagger** : Un outil open source pour la conception, la documentation et le test d'API RESTful. Il génère automatiquement une documentation interactive à partir de la spécification OpenAPI pour faciliter l'intégration et la consommation des API.
+- **Swagger UI** : Une interface utilisateur interactive pour visualiser et tester les API RESTful générées par Swagger. Elle permet aux développeurs d'explorer les ressources, les opérations et les paramètres des API de manière conviviale.
 
 ## Manuel de déploiement
 ### Prérequis
