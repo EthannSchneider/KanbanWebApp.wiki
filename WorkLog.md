@@ -86,3 +86,4 @@
 |               |                 | 1h    | écriture de la Liste des documents fournis                             |                                                  |
 |               |                 | 1h30  | mise au propre de la documentation / correction / vérification         |                                                  |
 |               |                 | 2h    | Création et écriture du glossaire                                      |                                                  | 
+|               |                 | 1h40  | écriture de la conclusion (non complète)                               |                                                  |
