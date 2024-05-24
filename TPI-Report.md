@@ -1,4 +1,5 @@
 # Table des matières
+
 - [Table des matières](#table-des-matières)
 - [Analyse préliminaire](#analyse-préliminaire)
   - [Introduction](#introduction)
@@ -9,7 +10,7 @@
   - [Concept](#concept)
     - [MCD](#mcd)
     - [MLD](#mld)
-    - [Maquette Frontend](#maquette-frontend)
+    - [Maquette/Design Frontend](#maquettedesign-frontend)
       - [Acceuil](#acceuil)
       - [Création d'un nouveau board (pop-up)](#création-dun-nouveau-board-pop-up)
       - [Création d'une nouvelle tâche (pop-up)](#création-dune-nouvelle-tâche-pop-up)
@@ -66,9 +67,11 @@
 
 # Analyse préliminaire
 ## Introduction
+
 Ce rapport présente le projet de travail pratique individuel (TPI) réalisé dans le cadre de ma formation en 4ème année de CFC Informaticien. Ce projet consiste en le développement d'une application web de gestion de projet utilisant la méthode Kanban. Cette application sera dotée d'un backend développé en Java Spring Boot et d'un frontend en Angular.
 
 ## Objectifs
+
 Les objectifs de ce projet sont les suivants :
 - Développer une application de gestion de projet kanban
   - Une page d'acceuil avec la liste des kanban
@@ -78,59 +81,73 @@ Les objectifs de ce projet sont les suivants :
 - Faire une applications avec le frameworks angular
 
 ## Planification initiale
+
 ![PlanificationInitial](img/PlanificationInitial.png) \
 *Planiication initiale du projet réalisé le premier jour du projet avec GanttProject*
 
 ## Planification initiale détaillé
+
 ![PlanificationDetailler](img/PlanificationDetailler.png) \
 *Planification détaillé du projet réalisé en debut de projet avec Excel*
 
 # Analyse / Conception
 ## Concept
 ### MCD
+
 ![Modele Conceptuelle de données créer avec draw.IO](img/MCD.jpg) \
 *Modele Conceptuelle de données créer avec draw.IO*
 
 ### MLD
+
 ![Modele logique de données générer avec DBeaver](img/MLD.png) \
 *Modele logique de données générer avec DBeaver*
 
-### Maquette Frontend
+### Maquette/Design Frontend
 #### Acceuil
+
 ![La maquette de la page d'acceuil du site](img/maquette/Home.png) \
 *La maquette de la page d'acceuil du site*
 
 #### Création d'un nouveau board (pop-up)
+
 ![La popup qui permet de créer un nouveau board kanban](img/maquette/popupCreationKanban.png) \
 *La popup qui permet de créer un nouveau board kanban*
 
 #### Création d'une nouvelle tâche (pop-up)
+
 ![La popup qui permet de créer une nouvelle tâche dans le board kanban](img/maquette/popupCreationTache.png) \
 *La popup qui permet de créer une nouvelle tâche dans le board kanban *
 
 #### L'aperçu du board kanban 
+
 ![le board kanban avec les tache que l'on peut déplacer](img/maquette/KanbanBoard.png) \
 *Le board kanban avec les tache que l'on peut déplacer*
 
 #### Backlog kanban 
+
 ![le backlog avec toutes les tâche en création](img/maquette/KanbanBacklog.png) \
 *le backlog avec toutes les tâche en création*
 
 #### Les details d'une tâche 
+
 ![la page des details d'une tâche](img/maquette/TacheDetails.png) \
 *la page des details d'une tâche*
 
 #### Les réglage du board kanban
+
 ![Les réglage du board kanban avec la possibilté de supprimé et modifier](img/maquette/boardSetting.png) \
 *Les réglage du board kanban avec la possibilté de supprimé et modifier*
 
 ## Stratégie de test
+
 La stratégie de test pour ce projet comprendra l'utilisation de tests unitaires pour le backend, ainsi que des tests manuels pour le frontend.
 
 ### Tests Unitaires (Backend)
+
 Les tests unitaires seront mis en place pour évaluer le bon fonctionnement des différentes composantes du backend développé en Java Spring Boot. Ces tests visent à vérifier le comportement des méthodes et des fonctionnalités unitaires de manière automatisée. Ils seront écrits en utilisant des frameworks de test tels que JUnit et Mockito.
 
 ### Tests Manuels (Frontend)
+
 Les tests manuels seront réalisés sur le frontend développé en Angular. Ils consisteront en des vérifications humaines interactives pour s'assurer que l'interface utilisateur fonctionne comme prévu et offre une expérience utilisateur optimale. Les tests manuels couvriront différents scénarios d'utilisation, en simulant les actions des utilisateurs finaux. Les résultats des tests seront consignés dans un tableau. À long terme, une solution de test automatique, telle que Selenium ou un autre framework, pourrait être une alternative bénéfique. Toutefois, en raison des contraintes de temps, les tests manuels suffiront pour assurer la qualité du projet. Je prévois de faire tester mon application par quelques personnes.
 
 ## Planification
@@ -145,9 +162,11 @@ La colone **To Test** et **To Review** n'ont pas été utilisé car les tests é
 
 ## Dossier de conception
 ### Structure de l'application
+
 L'application est structurée selon le modèle MVC, avec deux parties principales : le backend en Java Spring Boot (Modèle, Controlleur) et le frontend en Angular (Vue). Cette structure permet de séparer les préoccupations, facilitant ainsi la maintenance et l'évolutivité du projet.
 
 #### Backend
+
 Le backend est développé en Java Spring Boot, un framework Java populaire pour le développement d'applications web. Il suit une architecture RESTful pour la gestion des requêtes HTTP. Les principales composantes du backend sont les suivantes :
 - **Modèle** : Les classes de modèle représentant les entités de l'application, telles que Kanban et Task.
 - **Contrôleur** : Les contrôleurs REST pour gérer les requêtes HTTP et les réponses, tels que KanbanController et TaskController.
@@ -158,6 +177,7 @@ Le backend est développé en Java Spring Boot, un framework Java populaire pour
 - **Configuration** : Les classes de configuration pour Spring, telles que BeanConfiguration et WebConfig.
 
 #### Frontend
+
 Le frontend est développé en Angular, un framework de développement web populaire. Il suit une architecture modulaire pour organiser les composants, les services et les modules de l'application. J'ai structuré l'application frontend en plusieurs modules pour séparer les fonctionnalités et les composants. Les principaux modules et composants sont les suivants :
 - **App** : Module racine de l'application avec le composant principal et le routage.
   - **@Core** : Module central avec des composants et services partagés.
@@ -173,6 +193,7 @@ Le frontend est développé en Angular, un framework de développement web popul
 
 
 #### Contrôlleur Backend
+
 - **KanbanController** : Contrôleur pour les endpoints liés à Kanban.
   - GET **/api/kanban** : Retourne la liste des kanban.
   - POST **/api/kanban** : Crée un nouveau kanban.
@@ -187,6 +208,7 @@ Le frontend est développé en Angular, un framework de développement web popul
   - DELETE **/api/kanban/{kanbanName}/task/{taskName}** : Supprime une tâche.
 
 #### Exceptions Backend
+
 - **KanbanApplicationExcpetion**: Exception générale pour l'application.
   - **KanbanException** : Exception générale pour Kanban.
     - 409 **KanbanAlreadyExistException** : Exception pour Kanban existant déjà.
@@ -198,6 +220,7 @@ Le frontend est développé en Angular, un framework de développement web popul
 # Réalisation
 ## Dossier de réalisation
 ### Technologies utilisées
+
 - Visual Studio Code 1.89.0 (Universal)
 - Spring boot 3.2.2
 - Apache Maven 3.9.6
@@ -390,6 +413,7 @@ Documents fournis avec le produit :
 
 ## Sources
 ### Angular
+
 https://angular.io/guide/setup-local \
 https://angular.io/tutorial/tour-of-heroes/toh-pt0 \
 https://v6.material.angular.io/ \
@@ -397,29 +421,35 @@ https://angular.io/guide/event-binding \
 https://stackoverflow.com/questions/42664974/how-to-pass-data-to-dialog-of-angular-material-2 
 
 ### Java
+
 https://www.oracle.com/java/technologies/javase/codeconventions-namingconventions.html
 
 ### Spring Boot 
+
 https://medium.com/paysafe-bulgaria/springboot-dto-validation-good-practices-and-breakdown-fee69277b3b0 \
 https://github.com/FraktonDevelopers/spring-boot-angular-maven-build \
 https://stackoverflow.com/questions/3825990/http-response-code-for-post-when-resource-already-exists 
 
 ### HTML/CSS
+
 https://css-tricks.com/snippets/css/a-guide-to-flexbox/ \
 https://github.com/TomIsLoading/drag-and-drop-kanban/tree/main \
 https://stackoverflow.com/questions/4094126/how-to-add-border-radius-on-table-row 
 
 ### Documentation
+
 https://app.diagrams.net/ \
 https://www.markdownguide.org/basic-syntax/ \
 https://www.ganttproject.biz/ \
 https://en.wikipedia.org/wiki/Kanban_(development)#:~:text=Kanban%20(Japanese%3A%20%E7%9C%8B%E6%9D%BF%2C%20meaning,A%20Kanban%20board
 
 ### GitIgnore
+
 https://github.com/github/gitignore/blob/main/Maven.gitignore \
 https://github.com/github/gitignore/blob/main/Java.gitignore 
 
 ### Outils
+
 https://dbeaver.io/ \
 https://regex101.com/ 
 
@@ -427,15 +457,18 @@ https://regex101.com/
 
 ## Manuel de déploiement
 ### Prérequis
+
 - Obtenez la dernière version de l’application [ici](https://)
 - Disposez d’un serveur avec Java 17 installé
 
 ### Installation
+
 1. Transférer le jar sur le serveur
 2. Lancer le jar avec la commande `java -jar <nom_du_jar>.jar`
 3. Le serveur est maintenant accessible sur le port 8080 ou le port spécifié dans le fichier `application.yml`
 
 ### Configuration
+
 Pour configurer l'application, il est possible de modifier le fichier `application.yml` à la racine du jar.
 1. Créer un fichier `application.yml` à la racine du jar
 2. Ajouter les propriétés suivantes:
@@ -450,42 +483,49 @@ server:
 
 ## Manuel d'Utilisation
 ### Page d'accueil
+
 La page d'accueil de l'application affiche la liste des kanban disponibles. Vous pouvez créer un nouveau kanban en cliquant sur le bouton "Create a board". Pour accéder à un kanban existant, cliquez sur le kanban dans la liste.
 
 ![La page d'accueil du site](img/site/Acceuil.png) \
 *La page d'accueil du site*
 
 ### Création d'un nouveau board
+
 Pour créer un nouveau board, cliquez sur le bouton "Create a board" sur la page d'accueil. Entrez le nom du board (le nom est le seul champ obligatoire) et cliquez sur "Create" pour créer le board.
 
 ![La pop-up pour la création d'un nouveau board](img/site/CreateBoard.png) \
 *La pop-up pour la création d'un nouveau board*
 
 ### Edition d'un board
+
 Pour éditer un board, premierment selectionner le board dans la liste puis cliquez sur le bouton "⚙️" en haut à droite du board. Vous pouvez modifier le nom du board, la description et la couleur sur la page d'acceuil. Les modification sont sauvegarder automatiquement. Vous pouvez supprimer le board en cliquant sur le bouton "Delete" en haut a gauche de la page.
 
 ![La page d'édition d'un board kanban](img/site/EditBoard.png) \
 *La page d'édition d'un board kanban*
 
 ### Board Kanban
+
 Le board kanban affiche les colonnes "To Do", "In Progress", "To Test" et "Done" pour gérer les tâches. Vous ne pouvez pas ajouter une nouvelle tâche sur cette page. L'ajout d'une tâche se passsent sur la page backlog. Pour déplacer une tâche d'une colonne à une autre, faites glisser la tâche vers la colonne souhaitée. Si vous cliquer simplement sur la tâche, Vous serez rediriger sur la page de details/modification de la tâche.
 
 ![Le board avec les tâches en cours](img/site/Board.png) \
 *Le board avec les tâches en cours*
 
 ### Backlog kanban
+
 Le backlog kanban affiche la liste des tâches à réaliser. Vous pouvez ajouter une nouvelle tâche en cliquant sur le bouton "Create a task". Si vous cliquer sur la tâche vous serez rediriger sur la page de details/modification de la tâche. Sur cette page, vous pourrez modifié le status pour la mettre dans le board.
 
 ![Le backlog avec toutes les tâches en création](img/site/Backlog.png) \
 *Le backlog avec toutes les tâches en création*
 
 ### Création d'une nouvelle tâche
+
 Pour créer une nouvelle tâche, cliquez sur le bouton "Create a task" sur la page backlog.  Remplissez tout les champs avec des informations (Touts les champs sont obligatoire) et cliquez sur "Create" pour créer la tâche.
 
 ![La pop-up pour la création d'une nouvelle tâche](img/site/CreateTask.png) \
 *La pop-up pour la création d'une nouvelle tâche*
 
 ### Les details d'une tâche
+
 La page des details d'une tâche affiche toutes les informations de la tâche. Vous pouvez modifier les informations de manière dynamique. Vous pouvez supprimer la tâche en cliquant sur le bouton "Delete" en haut a gauche de la page. 
 
 ![La page des details d'une tâche](img/site/TaskDetails.png) \
