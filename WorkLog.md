@@ -82,3 +82,7 @@
 |               |                 | 1h    | Fix d'un problème avec le board si le nom étais trop long ça changer   |                                                  |
 |               |                 |       | pas de colone                                                          |                                                  |
 |               |                 | 1h    | écriture des erreurs restantes                                         |                                                  |
+| 24 Mai 2024   | 7h10            | 1h    | écriture d'un Manuel d'Utilisation                                     |                                                  |
+|               |                 | 1h    | écriture de la Liste des documents fournis                             |                                                  |
+|               |                 | 1h    | mise au propre de la documentation / correction / vérification         |                                                  |
+|               |                 | 1h    |                                                                        |                                                  | 
