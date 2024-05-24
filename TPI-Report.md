@@ -399,10 +399,10 @@ Documents fournis avec le produit :
 
 ### Autres documents du projet
 
-- [Cahier des charges](https://)
+- [Cahier des charges](pdf/technical%20specifications.pdf)
 - [Journal de travail](https://github.com/EthannSchneider/KanbanWebApp/wiki/WorkLog)
 - [Dossier de projet (Wiki)](https://github.com/EthannSchneider/KanbanWebApp/wiki/TPI-Report)
-- [Dossier de projet (PDF)]()
+- [Dossier de projet (PDF)](pdf/TPI-Report.pdf)
 - [Repository GitHub](https://github.com/EthannSchneider/KanbanWebApp)
 - [Projet GitHub](https://github.com/users/EthannSchneider/projects/4)
 
