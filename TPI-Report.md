@@ -43,9 +43,10 @@
 - [Annexes](#annexes)
   - [Résumé du rapport du TPI](#résumé-du-rapport-du-tpi)
   - [Sources](#sources)
-    - [Angular guide](#angular-guide)
-    - [Spring Boot guide](#spring-boot-guide)
-    - [HTML/CSS guide](#htmlcss-guide)
+    - [Angular](#angular)
+    - [Java](#java)
+    - [Spring Boot](#spring-boot)
+    - [HTML/CSS](#htmlcss)
     - [Documentation](#documentation)
     - [GitIgnore](#gitignore)
     - [Outils](#outils)
@@ -56,6 +57,12 @@
     - [Configuration](#configuration)
   - [Manuel d'Utilisation](#manuel-dutilisation)
     - [Page d'accueil](#page-daccueil)
+    - [Création d'un nouveau board](#création-dun-nouveau-board)
+    - [Edition d'un board](#edition-dun-board)
+    - [Board Kanban](#board-kanban)
+    - [Backlog kanban](#backlog-kanban-1)
+    - [Création d'une nouvelle tâche](#création-dune-nouvelle-tâche)
+    - [Les details d'une tâche](#les-details-dune-tâche-1)
 
 # Analyse préliminaire
 ## Introduction
@@ -72,50 +79,50 @@ Les objectifs de ce projet sont les suivants :
 
 ## Planification initiale
 ![PlanificationInitial](img/PlanificationInitial.png) \
-Planiication initiale du projet réalisé le premier jour du projet avec GanttProject
+*Planiication initiale du projet réalisé le premier jour du projet avec GanttProject*
 
 ## Planification initiale détaillé
 ![PlanificationDetailler](img/PlanificationDetailler.png) \
-Planification détaillé du projet réalisé en debut de projet avec Excel
+*Planification détaillé du projet réalisé en debut de projet avec Excel*
 
 # Analyse / Conception
 ## Concept
 ### MCD
 ![Modele Conceptuelle de données créer avec draw.IO](img/MCD.jpg) \
-Modele Conceptuelle de données créer avec draw.IO
+*Modele Conceptuelle de données créer avec draw.IO*
 
 ### MLD
 ![Modele logique de données générer avec DBeaver](img/MLD.png) \
-Modele logique de données générer avec DBeaver
+*Modele logique de données générer avec DBeaver*
 
 ### Maquette Frontend
 #### Acceuil
-![La maquette de la page d'acceuil du site](img/maquette/Home.png) \ 
-La maquette de la page d'acceuil du site
+![La maquette de la page d'acceuil du site](img/maquette/Home.png) \
+*La maquette de la page d'acceuil du site*
 
 #### Création d'un nouveau board (pop-up)
 ![La popup qui permet de créer un nouveau board kanban](img/maquette/popupCreationKanban.png) \
-La popup qui permet de créer un nouveau board kanban
+*La popup qui permet de créer un nouveau board kanban*
 
 #### Création d'une nouvelle tâche (pop-up)
 ![La popup qui permet de créer une nouvelle tâche dans le board kanban](img/maquette/popupCreationTache.png) \
-La popup qui permet de créer une nouvelle tâche dans le board kanban 
+*La popup qui permet de créer une nouvelle tâche dans le board kanban *
 
 #### L'aperçu du board kanban 
 ![le board kanban avec les tache que l'on peut déplacer](img/maquette/KanbanBoard.png) \
-Le board kanban avec les tache que l'on peut déplacer
+*Le board kanban avec les tache que l'on peut déplacer*
 
 #### Backlog kanban 
 ![le backlog avec toutes les tâche en création](img/maquette/KanbanBacklog.png) \
-le backlog avec toutes les tâche en création
+*le backlog avec toutes les tâche en création*
 
 #### Les details d'une tâche 
 ![la page des details d'une tâche](img/maquette/TacheDetails.png) \
-la page des details d'une tâche
+*la page des details d'une tâche*
 
 #### Les réglage du board kanban
 ![Les réglage du board kanban avec la possibilté de supprimé et modifier](img/maquette/boardSetting.png) \
-Les réglage du board kanban avec la possibilté de supprimé et modifier
+*Les réglage du board kanban avec la possibilté de supprimé et modifier*
 
 ## Stratégie de test
 La stratégie de test pour ce projet comprendra l'utilisation de tests unitaires pour le backend, ainsi que des tests manuels pour le frontend.
@@ -340,22 +347,22 @@ Le frontend est développé en Angular, un framework de développement web popul
 ### Tests Unitaires (Backend)
 
 ![Test unitaire réaliser pour tester les controlleurs](img/test/unitaire/controller.png) \
-Test unitaire réaliser pour tester les controlleurs \
+*Test unitaire réaliser pour tester les controlleurs* \
 ![Test unitaire réaliser pour tester les services](img/test/unitaire/service.png) \
-Test unitaire réaliser pour tester les services 
+*Test unitaire réaliser pour tester les services*
 
 ### Tests Manuels (Frontend)
 #### Testeur Nathan 
 
 ![Test réaliser par Nathan Chauveau un de mes camarades de classe](img/test/manuel/Nathan%201.png) \
 ![Test réaliser par Nathan Chauveau un de mes camarades de classe](img/test/manuel/Nathan%202.png) \
-Test réaliser par Nathan Chauveau un de mes camarades de classe
+*Test réaliser par Nathan Chauveau un de mes camarades de classe*
 
 #### Testeur Romain 
 
 ![Test réaliser par Romain Humbert-Droz-Laurent un de mes camarades de classe](img/test/manuel/Nathan%201.png) \
-![Test réaliser par Romain Humbert-Droz-Laurent un de mes camarades de classe](img/test/manuel/Nathan%202.png) \ 
-Test réaliser par Romain Humbert-Droz-Laurent un de mes camarades de classe
+![Test réaliser par Romain Humbert-Droz-Laurent un de mes camarades de classe](img/test/manuel/Nathan%202.png) \
+*Test réaliser par Romain Humbert-Droz-Laurent un de mes camarades de classe*
 
 ## Erreurs restantes
 
@@ -382,19 +389,22 @@ Documents fournis avec le produit :
 ## Résumé du rapport du TPI
 
 ## Sources
-### Angular guide
+### Angular
 https://angular.io/guide/setup-local \
 https://angular.io/tutorial/tour-of-heroes/toh-pt0 \
 https://v6.material.angular.io/ \
 https://angular.io/guide/event-binding \
 https://stackoverflow.com/questions/42664974/how-to-pass-data-to-dialog-of-angular-material-2 
 
-### Spring Boot guide
+### Java
+https://www.oracle.com/java/technologies/javase/codeconventions-namingconventions.html
+
+### Spring Boot 
 https://medium.com/paysafe-bulgaria/springboot-dto-validation-good-practices-and-breakdown-fee69277b3b0 \
 https://github.com/FraktonDevelopers/spring-boot-angular-maven-build \
 https://stackoverflow.com/questions/3825990/http-response-code-for-post-when-resource-already-exists 
 
-### HTML/CSS guide
+### HTML/CSS
 https://css-tricks.com/snippets/css/a-guide-to-flexbox/ \
 https://github.com/TomIsLoading/drag-and-drop-kanban/tree/main \
 https://stackoverflow.com/questions/4094126/how-to-add-border-radius-on-table-row 
@@ -440,7 +450,43 @@ server:
 
 ## Manuel d'Utilisation
 ### Page d'accueil
-La page d'accueil de l'application affiche la liste des kanban disponibles. Vous pouvez créer un nouveau kanban en cliquant sur le bouton "Create a board". Pour accéder à un kanban existant, cliquez sur le nom du kanban dans la liste. \
-![Page d'acceuil du site](img/site/Acceuil.png) \
-La page d'accueil du site
+La page d'accueil de l'application affiche la liste des kanban disponibles. Vous pouvez créer un nouveau kanban en cliquant sur le bouton "Create a board". Pour accéder à un kanban existant, cliquez sur le kanban dans la liste.
 
+![La page d'accueil du site](img/site/Acceuil.png) \
+*La page d'accueil du site*
+
+### Création d'un nouveau board
+Pour créer un nouveau board, cliquez sur le bouton "Create a board" sur la page d'accueil. Entrez le nom du board (le nom est le seul champ obligatoire) et cliquez sur "Create" pour créer le board.
+
+![La pop-up pour la création d'un nouveau board](img/site/CreateBoard.png) \
+*La pop-up pour la création d'un nouveau board*
+
+### Edition d'un board
+Pour éditer un board, premierment selectionner le board dans la liste puis cliquez sur le bouton "⚙️" en haut à droite du board. Vous pouvez modifier le nom du board, la description et la couleur sur la page d'acceuil. Les modification sont sauvegarder automatiquement. Vous pouvez supprimer le board en cliquant sur le bouton "Delete" en haut a gauche de la page.
+
+![La page d'édition d'un board kanban](img/site/EditBoard.png) \
+*La page d'édition d'un board kanban*
+
+### Board Kanban
+Le board kanban affiche les colonnes "To Do", "In Progress", "To Test" et "Done" pour gérer les tâches. Vous ne pouvez pas ajouter une nouvelle tâche sur cette page. L'ajout d'une tâche se passsent sur la page backlog. Pour déplacer une tâche d'une colonne à une autre, faites glisser la tâche vers la colonne souhaitée. Si vous cliquer simplement sur la tâche, Vous serez rediriger sur la page de details/modification de la tâche.
+
+![Le board avec les tâches en cours](img/site/Board.png) \
+*Le board avec les tâches en cours*
+
+### Backlog kanban
+Le backlog kanban affiche la liste des tâches à réaliser. Vous pouvez ajouter une nouvelle tâche en cliquant sur le bouton "Create a task". Si vous cliquer sur la tâche vous serez rediriger sur la page de details/modification de la tâche. Sur cette page, vous pourrez modifié le status pour la mettre dans le board.
+
+![Le backlog avec toutes les tâches en création](img/site/Backlog.png) \
+*Le backlog avec toutes les tâches en création*
+
+### Création d'une nouvelle tâche
+Pour créer une nouvelle tâche, cliquez sur le bouton "Create a task" sur la page backlog.  Remplissez tout les champs avec des informations (Touts les champs sont obligatoire) et cliquez sur "Create" pour créer la tâche.
+
+![La pop-up pour la création d'une nouvelle tâche](img/site/CreateTask.png) \
+*La pop-up pour la création d'une nouvelle tâche*
+
+### Les details d'une tâche
+La page des details d'une tâche affiche toutes les informations de la tâche. Vous pouvez modifier les informations de manière dynamique. Vous pouvez supprimer la tâche en cliquant sur le bouton "Delete" en haut a gauche de la page. 
+
+![La page des details d'une tâche](img/site/TaskDetails.png) \
+*La page des details d'une tâche*
