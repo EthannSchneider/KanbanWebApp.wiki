@@ -1,3 +1,62 @@
+# Table des matières
+- [Table des matières](#table-des-matières)
+- [Analyse préliminaire](#analyse-préliminaire)
+  - [Introduction](#introduction)
+  - [Objectifs](#objectifs)
+  - [Planification initiale](#planification-initiale)
+  - [Planification initiale détaillé](#planification-initiale-détaillé)
+- [Analyse / Conception](#analyse--conception)
+  - [Concept](#concept)
+    - [MCD](#mcd)
+    - [MLD](#mld)
+    - [Maquette Frontend](#maquette-frontend)
+      - [Acceuil](#acceuil)
+      - [Création d'un nouveau board (pop-up)](#création-dun-nouveau-board-pop-up)
+      - [Création d'une nouvelle tâche (pop-up)](#création-dune-nouvelle-tâche-pop-up)
+      - [L'aperçu du board kanban](#laperçu-du-board-kanban)
+      - [Backlog kanban](#backlog-kanban)
+      - [Les details d'une tâche](#les-details-dune-tâche)
+      - [Les réglage du board kanban](#les-réglage-du-board-kanban)
+  - [Stratégie de test](#stratégie-de-test)
+    - [Tests Unitaires (Backend)](#tests-unitaires-backend)
+    - [Tests Manuels (Frontend)](#tests-manuels-frontend)
+  - [Planification](#planification)
+  - [Dossier de conception](#dossier-de-conception)
+    - [Structure de l'application](#structure-de-lapplication)
+      - [Backend](#backend)
+      - [Frontend](#frontend)
+      - [Contrôlleur Backend](#contrôlleur-backend)
+      - [Exceptions Backend](#exceptions-backend)
+- [Réalisation](#réalisation)
+  - [Dossier de réalisation](#dossier-de-réalisation)
+    - [Technologies utilisées](#technologies-utilisées)
+    - [Arborescense de fichiers](#arborescense-de-fichiers)
+  - [Description des tests effectués](#description-des-tests-effectués)
+    - [Tests Unitaires (Backend)](#tests-unitaires-backend-1)
+    - [Tests Manuels (Frontend)](#tests-manuels-frontend-1)
+      - [Testeur Nathan](#testeur-nathan)
+      - [Testeur Romain](#testeur-romain)
+  - [Erreurs restantes](#erreurs-restantes)
+  - [Liste des documents fournis](#liste-des-documents-fournis)
+    - [Autres documents du projet](#autres-documents-du-projet)
+- [Conclusions](#conclusions)
+- [Annexes](#annexes)
+  - [Résumé du rapport du TPI](#résumé-du-rapport-du-tpi)
+  - [Sources](#sources)
+    - [Angular guide](#angular-guide)
+    - [Spring Boot guide](#spring-boot-guide)
+    - [HTML/CSS guide](#htmlcss-guide)
+    - [Documentation](#documentation)
+    - [GitIgnore](#gitignore)
+    - [Outils](#outils)
+  - [Bibliographie](#bibliographie)
+  - [Manuel de déploiement](#manuel-de-déploiement)
+    - [Prérequis](#prérequis)
+    - [Installation](#installation)
+    - [Configuration](#configuration)
+  - [Manuel d'Utilisation](#manuel-dutilisation)
+    - [Page d'accueil](#page-daccueil)
+
 # Analyse préliminaire
 ## Introduction
 Ce rapport présente le projet de travail pratique individuel (TPI) réalisé dans le cadre de ma formation en 4ème année de CFC Informaticien. Ce projet consiste en le développement d'une application web de gestion de projet utilisant la méthode Kanban. Cette application sera dotée d'un backend développé en Java Spring Boot et d'un frontend en Angular.
@@ -12,48 +71,50 @@ Les objectifs de ce projet sont les suivants :
 - Faire une applications avec le frameworks angular
 
 ## Planification initiale
-![PlanificationInitial](img/PlanificationInitial.png)
+![PlanificationInitial](img/PlanificationInitial.png) \
+Planiication initiale du projet réalisé le premier jour du projet avec GanttProject
 
 ## Planification initiale détaillé
-![PlanificationDetailler](img/PlanificationDetailler.png)
+![PlanificationDetailler](img/PlanificationDetailler.png) \
+Planification détaillé du projet réalisé en debut de projet avec Excel
 
 # Analyse / Conception
 ## Concept
 ### MCD
-![Modele Conceptuelle de données créer avec draw.IO](img/MCD.jpg)
+![Modele Conceptuelle de données créer avec draw.IO](img/MCD.jpg) \
 Modele Conceptuelle de données créer avec draw.IO
 
 ### MLD
-![Modele logique de données générer avec DBeaver](img/MLD.png)
+![Modele logique de données générer avec DBeaver](img/MLD.png) \
 Modele logique de données générer avec DBeaver
 
 ### Maquette Frontend
 #### Acceuil
-![La maquette de la page d'acceuil du site](img/maquette/Home.png)
+![La maquette de la page d'acceuil du site](img/maquette/Home.png) \ 
 La maquette de la page d'acceuil du site
 
 #### Création d'un nouveau board (pop-up)
-![La popup qui permet de créer un nouveau board kanban](img/maquette/popupCreationKanban.png)
+![La popup qui permet de créer un nouveau board kanban](img/maquette/popupCreationKanban.png) \
 La popup qui permet de créer un nouveau board kanban
 
 #### Création d'une nouvelle tâche (pop-up)
-![La popup qui permet de créer une nouvelle tâche dans le board kanban](img/maquette/popupCreationTache.png)
+![La popup qui permet de créer une nouvelle tâche dans le board kanban](img/maquette/popupCreationTache.png) \
 La popup qui permet de créer une nouvelle tâche dans le board kanban 
 
 #### L'aperçu du board kanban 
-![le board kanban avec les tache que l'on peut déplacer](img/maquette/KanbanBoard.png)
+![le board kanban avec les tache que l'on peut déplacer](img/maquette/KanbanBoard.png) \
 Le board kanban avec les tache que l'on peut déplacer
 
 #### Backlog kanban 
-![le backlog avec toutes les tâche en création](img/maquette/KanbanBacklog.png)
+![le backlog avec toutes les tâche en création](img/maquette/KanbanBacklog.png) \
 le backlog avec toutes les tâche en création
 
 #### Les details d'une tâche 
-![la page des details d'une tâche](img/maquette/TacheDetails.png)
+![la page des details d'une tâche](img/maquette/TacheDetails.png) \
 la page des details d'une tâche
 
 #### Les réglage du board kanban
-![Les réglage du board kanban avec la possibilté de supprimé et modifier](img/maquette/boardSetting.png)
+![Les réglage du board kanban avec la possibilté de supprimé et modifier](img/maquette/boardSetting.png) \
 Les réglage du board kanban avec la possibilté de supprimé et modifier
 
 ## Stratégie de test
@@ -66,6 +127,14 @@ Les tests unitaires seront mis en place pour évaluer le bon fonctionnement des 
 Les tests manuels seront réalisés sur le frontend développé en Angular. Ils consisteront en des vérifications humaines interactives pour s'assurer que l'interface utilisateur fonctionne comme prévu et offre une expérience utilisateur optimale. Les tests manuels couvriront différents scénarios d'utilisation, en simulant les actions des utilisateurs finaux. Les résultats des tests seront consignés dans un tableau. À long terme, une solution de test automatique, telle que Selenium ou un autre framework, pourrait être une alternative bénéfique. Toutefois, en raison des contraintes de temps, les tests manuels suffiront pour assurer la qualité du projet. Je prévois de faire tester mon application par quelques personnes.
 
 ## Planification
+
+La planification du projet a étais réalisé sur un projet kanban Github. La Réalisation du projet c'est fait en respectant la méthodologie agile kanban. Le board kanban avait les colonnes suivantes :
+- **Backlog** : Tâches à réaliser
+- **To Do** : Tâches en cours de réalisation
+- **In Progress** : Tâches en cours de réalisation
+- **Done** : Tâches réalisées
+
+La colone **To Test** et **To Review** n'ont pas été utilisé car les tests étaient réalisé en même temps que le développement. La colone **To Review** n'a pas été utilisé car je suis seul executant sur le projet. 
 
 ## Dossier de conception
 ### Structure de l'application
@@ -121,7 +190,7 @@ Le frontend est développé en Angular, un framework de développement web popul
 
 # Réalisation
 ## Dossier de réalisation
-### Logiciels utilisés
+### Technologies utilisées
 - Visual Studio Code 1.89.0 (Universal)
 - Spring boot 3.2.2
 - Apache Maven 3.9.6
@@ -270,53 +339,79 @@ Le frontend est développé en Angular, un framework de développement web popul
 ## Description des tests effectués
 ### Tests Unitaires (Backend)
 
-![Test unitaire réaliser pour tester les controlleurs](img/test/unitaire/controller.png)
-Test unitaire réaliser pour tester les controlleurs
-![Test unitaire réaliser pour tester les services](img/test/unitaire/service.png)
-Test unitaire réaliser pour tester les services
+![Test unitaire réaliser pour tester les controlleurs](img/test/unitaire/controller.png) \
+Test unitaire réaliser pour tester les controlleurs \
+![Test unitaire réaliser pour tester les services](img/test/unitaire/service.png) \
+Test unitaire réaliser pour tester les services 
 
 ### Tests Manuels (Frontend)
-#### Nathan 
+#### Testeur Nathan 
 
-![Test réaliser par Nathan Chauveau un de mes camarades de classe](img/test/manuel/Nathan%201.png)
-![Test réaliser par Nathan Chauveau un de mes camarades de classe](img/test/manuel/Nathan%202.png)
+![Test réaliser par Nathan Chauveau un de mes camarades de classe](img/test/manuel/Nathan%201.png) \
+![Test réaliser par Nathan Chauveau un de mes camarades de classe](img/test/manuel/Nathan%202.png) \
 Test réaliser par Nathan Chauveau un de mes camarades de classe
 
-#### Romain 
+#### Testeur Romain 
 
-![Test réaliser par Romain Humbert-Droz-Laurent un de mes camarades de classe](img/test/manuel/Nathan%201.png)
-![Test réaliser par Romain Humbert-Droz-Laurent un de mes camarades de classe](img/test/manuel/Nathan%202.png)
+![Test réaliser par Romain Humbert-Droz-Laurent un de mes camarades de classe](img/test/manuel/Nathan%201.png) \
+![Test réaliser par Romain Humbert-Droz-Laurent un de mes camarades de classe](img/test/manuel/Nathan%202.png) \ 
 Test réaliser par Romain Humbert-Droz-Laurent un de mes camarades de classe
 
 ## Erreurs restantes
 
-Je n'ai pas rencontré de problèmes majeurs dans le fonctionnement de mon application, mais j'ai reçu de nombreux commentaires concernant le choix des couleurs et le design général de celle-ci. Les utilisateurs ont exprimé des réserves et des suggestions sur l'esthétique et l'ergonomie de l'interface, ce qui indique qu'il y a peut-être un besoin d'amélioration dans ces aspects visuels pour offrir une meilleure expérience utilisateur.
+Je n'ai pas rencontré de problèmes majeurs dans le fonctionnement de mon application et la majorité des problème rencontré en cours de development on étais corrigées directement, mais j'ai reçu de nombreux commentaires concernant le choix des couleurs et le design général de celle-ci. Les utilisateurs ont exprimé des réserves et des suggestions sur l'esthétique et l'ergonomie de l'interface, ce qui indique qu'il y a peut-être un besoin d'amélioration dans ces aspects visuels pour offrir une meilleure expérience utilisateur.
 
 ## Liste des documents fournis
 
+Documents fournis avec le produit :
+- Manuel de déploiement (en annexe)
+- Manuel d'utilisation (en annexe)
 
+### Autres documents du projet
+
+- [Cahier des charges](https://)
+- [Journal de travail](https://github.com/EthannSchneider/KanbanWebApp/wiki/WorkLog)
+- [Dossier de projet (Wiki)](https://github.com/EthannSchneider/KanbanWebApp/wiki/TPI-Report)
+- [Dossier de projet (PDF)]()
+- [Repository GitHub](https://github.com/EthannSchneider/KanbanWebApp)
+- [Projet GitHub](https://github.com/users/EthannSchneider/projects/4)
 
 # Conclusions
- 
+
 # Annexes
 ## Résumé du rapport du TPI
 
 ## Sources
-https://github.com/FraktonDevelopers/spring-boot-angular-maven-build
-https://github.com/github/gitignore/blob/main/Maven.gitignore
-https://github.com/github/gitignore/blob/main/Java.gitignore
-https://angular.io/guide/setup-local
-https://angular.io/tutorial/tour-of-heroes/toh-pt0
-https://v6.material.angular.io/
-https://angular.io/guide/event-binding
-https://css-tricks.com/snippets/css/a-guide-to-flexbox/
-https://medium.com/paysafe-bulgaria/springboot-dto-validation-good-practices-and-breakdown-fee69277b3b0
-https://stackoverflow.com/questions/4094126/how-to-add-border-radius-on-table-row
-https://stackoverflow.com/questions/3825990/http-response-code-for-post-when-resource-already-exists
-https://stackoverflow.com/questions/42664974/how-to-pass-data-to-dialog-of-angular-material-2
-https://app.diagrams.net/
-https://dbeaver.io/
-https://regex101.com/
+### Angular guide
+https://angular.io/guide/setup-local \
+https://angular.io/tutorial/tour-of-heroes/toh-pt0 \
+https://v6.material.angular.io/ \
+https://angular.io/guide/event-binding \
+https://stackoverflow.com/questions/42664974/how-to-pass-data-to-dialog-of-angular-material-2 
+
+### Spring Boot guide
+https://medium.com/paysafe-bulgaria/springboot-dto-validation-good-practices-and-breakdown-fee69277b3b0 \
+https://github.com/FraktonDevelopers/spring-boot-angular-maven-build \
+https://stackoverflow.com/questions/3825990/http-response-code-for-post-when-resource-already-exists 
+
+### HTML/CSS guide
+https://css-tricks.com/snippets/css/a-guide-to-flexbox/ \
+https://github.com/TomIsLoading/drag-and-drop-kanban/tree/main \
+https://stackoverflow.com/questions/4094126/how-to-add-border-radius-on-table-row 
+
+### Documentation
+https://app.diagrams.net/ \
+https://www.markdownguide.org/basic-syntax/ \
+https://www.ganttproject.biz/ \
+https://en.wikipedia.org/wiki/Kanban_(development)#:~:text=Kanban%20(Japanese%3A%20%E7%9C%8B%E6%9D%BF%2C%20meaning,A%20Kanban%20board
+
+### GitIgnore
+https://github.com/github/gitignore/blob/main/Maven.gitignore \
+https://github.com/github/gitignore/blob/main/Java.gitignore 
+
+### Outils
+https://dbeaver.io/ \
+https://regex101.com/ 
 
 ## Bibliographie
 
@@ -342,4 +437,10 @@ server:
   port: 8080 # port d'écoute du serveur peut être modifié
 ```
 3. Redémarrer l'application
+
+## Manuel d'Utilisation
+### Page d'accueil
+La page d'accueil de l'application affiche la liste des kanban disponibles. Vous pouvez créer un nouveau kanban en cliquant sur le bouton "Create a board". Pour accéder à un kanban existant, cliquez sur le nom du kanban dans la liste. \
+![Page d'acceuil du site](img/site/Acceuil.png) \
+La page d'accueil du site
 

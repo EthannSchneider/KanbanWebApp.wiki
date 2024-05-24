@@ -1,7 +1,7 @@
 # Journal de travails Ethann
 
-| Jours         | Heure Par Jours | Heure | Description                                                            | Problème/Remarque                                |
-|---------------|-----------------|-------|------------------------------------------------------------------------|--------------------------------------------------|
+| Jours         | Heure Par Jours | Heure | Description                                                            | Problème/Remarque                                |
+| ------------- | --------------- | ----- | ---------------------------------------------------------------------- | ------------------------------------------------ |
 | 30 Avril 2024 | 6h20            | 1h    | Prise en main / lecture du cahier des charges                          | Numéro de téléphone incorrect dans le cdc        |
 |               |                 | 30m   | Visite de l’expert M. Malherbe + cahier des charges signés             |                                                  |
 |               |                 | 2h    | Préparation des tâches sur mon board kanban sur github                 |                                                  |
@@ -20,7 +20,7 @@
 |               |                 | 30m   | Clean de ma documentation + clean de mon journal de travail            |                                                  |
 | 6 Mai 2024    | 6h20            | 30m   | Implémentation final de la openapi docs sur l'application              |                                                  |
 |               |                 | 45m   | Ajout d'un champ box colors dans la table kanban pour le frontend      |                                                  |
-|               |                 |       | + Ajout du controlleur pour retourner un objet kanban avec son nom     |                                                  |
+|               |                 |       | + Ajout du controlleur pour retourner un objet kanban avec son nom     |                                                  |
 |               |                 | 15m   | Discution avec M. Wyssa sur l'avancement du projet                     |                                                  |
 |               |                 | 1h30  | Ajout de test unitaire pour le controller et le service kanban         |                                                  |
 |               |                 | 3h20  | Ajout du frontend en angular et mise en place de la page d'acceuil     |                                                  |
