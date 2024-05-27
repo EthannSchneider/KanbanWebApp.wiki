@@ -72,7 +72,7 @@
 # Analyse préliminaire
 ## Introduction
 
-Ce rapport présente le projet de travail pratique individuel (TPI) réalisé dans le cadre de ma formation en 4ème année de CFC Informaticien. Ce projet consiste en le développement d'une application web de gestion de projet utilisant la méthode Kanban. Cette application sera dotée d'un backend développé en Java Spring Boot et d'un frontend en Angular.
+Ce rapport présente le projet de travail pratique individuel (TPI) réalisé dans le cadre de ma formation en 4ème année de CFC Informaticien. Ce projet présente le développement d'une application web Kanban visant à améliorer la gestion de projets en offrant des fonctionnalités de création, d'organisation et de suivi des tâches. Le projet utilise Spring Boot pour le backend et Angular pour le frontend, garantissant une application robuste et performante.
 
 ## Objectifs
 
@@ -449,6 +449,12 @@ En Conclusion, tous les objectifs qui avaient été fixés ont été atteints da
 # Annexes
 ## Résumé du rapport du TPI
 
+Le besoin d'une application Kanban efficace a été identifié pour améliorer la gestion des tâches et la collaboration au sein des équipes de projet. L'objectif était de développer une application intuitive, réactive et capable de gérer des tâches à travers différentes colonnes (To Do, In Progress, To Test, Done).
+
+L'application a été développée en utilisant une approche Agile, avec Spring Boot pour le backend et Angular pour le frontend. Le backend gère les entités Kanban, Board et Task via des API REST, tandis que le frontend fournit une interface utilisateur réactive avec des composants Angular Material. Les tests unitaires et d'intégration ont été réalisés pour assurer la qualité et la fiabilité de l'application.
+
+L'application offre des fonctionnalités complètes de gestion des tâches. Les principaux avantages incluent une interface simple, des technologies modernes et une gestion efficace des tâches. Cependant, des améliorations sont possibles en termes de d'interface graphique. Les défis rencontrés ont inclus l'intégration frontend-backend et la configuration de la base de données.
+
 ## Sources
 ### Angular
 
@@ -536,7 +542,7 @@ https://regex101.com/
 ## Manuel de déploiement
 ### Prérequis
 
-- Obtenez la dernière version de l’application [ici](https://)
+- Obtenez la dernière version de l’application [ici](https://github.com/EthannSchneider/KanbanWebApp/releases/tag/1.0.0) 
 - Disposez d’un serveur avec Java 17 installé
 
 ### Installation
