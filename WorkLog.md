@@ -85,9 +85,10 @@
 | 24 Mai 2024   | 7h10            | 1h    | écriture d'un Manuel d'Utilisation                                     |                                                  |
 |               |                 | 1h    | écriture de la Liste des documents fournis                             |                                                  |
 |               |                 | 1h30  | mise au propre de la documentation / correction / vérification         |                                                  |
-|               |                 | 2h    | Création et écriture du glossaire                                      |                                                  | 
+|               |                 | 2h    | Création et écriture du glossaire                                      |                                                  |
 |               |                 | 1h40  | écriture de la conclusion (non complète)                               |                                                  |
 | 27 Mai 2024   | 2h20            | 30m   | Discution / review M. Wyssa                                            |                                                  |
 |               |                 | 1h    | Documentation résumé rapport de tpi                                    |                                                  |
 |               |                 | 30m   | Tags de l'application                                                  |                                                  |
 |               |                 | 20m   | Relecture/Correction                                                   |                                                  |
+| 28 Mai 2024   | 6h20            | 1h15  | Correction d'orthograpge dans la documentation avec Chat GPT           |                                                  |
