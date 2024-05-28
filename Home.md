@@ -27,7 +27,7 @@ This is a simple Kanban board web application that allows you to create, edit, a
 
 *French might be used on this page*
 
-- [Tpi report](tpi/TPI-Report.md)
-- [WorkLog](tpi/WorkLog.md)
-- [DeployManual](tpi/DeployManual.md)
-- [UserManual](tpi/UserManual.md)
+- [Tpi report](TPI-Report)
+- [WorkLog](WorkLog)
+- [DeployManual](DeployManual)
+- [UserManual](UserManual)
