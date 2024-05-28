@@ -234,46 +234,56 @@ Lorsque le serveur est lancé, l'URL **/api/docs/ui** ou **/api/docs/swagger-ui/
 
 ```
 .
-├── README.md: Un fichier markdown fournissant une vue d'ensemble du projet, y compris les instructions d'installation, 
-|              d'utilisation et d'autres informations pertinentes.
-├── pom.xml: Le fichier Project Object Model pour Apache Maven, contenant les détails de configuration, les dépendances 
-|            et les instructions de build pour le projet Java.
+├── README.md: Un fichier markdown fournissant une vue d'ensemble du projet, y compris les instructions
+|              d'installation, d'utilisation et d'autres informations pertinentes.
+├── pom.xml: Le fichier Project Object Model pour Apache Maven, contenant les détails de 
+|            configuration, les dépendances et les instructions de build pour le projet Java.
 └── src: Le répertoire est divisé en deux parties principales : main et test.
     ├── main: Contient le code source principal de l'application. (java, angular et resources)
     │   ├── angular: Contient l'application front-end Angular.
-    │   │   ├── angular.json: Fichier de configuration pour Angular CLI, définissant les paramètres du projet et 
-    |   |   |                 les configurations de build.
-    │   │   ├── package-lock.json: Fichier généré automatiquement qui enregistre les versions exactes des dépendances 
-    |   |   |                      NPM installées.
-    │   │   ├── package.json: Fichier de configuration pour le projet Angular, listant les dépendances, les scripts 
-    |   |   |                 et les métadonnées.
-    │   │   ├── proxy.conf.json: Fichier de configuration pour configurer un proxy afin de rediriger les appels API 
-    |   |   |                    pendant le développement.
+    │   │   ├── angular.json: Fichier de configuration pour Angular CLI, définissant les
+    |   |   |                 paramètres du projet et les configurations de build.
+    │   │   ├── package-lock.json: Fichier généré automatiquement qui enregistre les versions  
+    |   |   |                     exactes des dépendances NPM installées.
+    │   │   ├── package.json: Fichier de configuration pour le projet Angular, listant les dépendances, 
+    |   |   |                 les scripts et les métadonnées.
+    │   │   ├── proxy.conf.json: Fichier de configuration pour configurer un proxy afin de rediriger
+    |   |   |                    les appels API pendant le développement.
     │   │   ├── src: Contient le code source de l'application Angular.
-    │   │   │   ├── app: Contient les composants, modules, services et utilitaires spécifiques à l'application.
+    │   │   │   ├── app: Contient les composants, modules, services et utilitaires spécifiques
+    |   |   |   |         à l'application.
     │   │   │   │   ├── @core: Module central avec des composants et services partagés.
     │   │   │   │   │   ├── component: Répertoire pour les composants centraux.
     │   │   │   │   │   │   ├── board-backlog: Composant pour afficher le backlog du tableau.
-    │   │   │   │   │   │   │   ├── board-backlog.component.html: Template HTML pour le composant board-backlog.
-    │   │   │   │   │   │   │   ├── board-backlog.component.scss: Feuille de style pour le composant board-backlog.
-    │   │   │   │   │   │   │   ├── board-backlog.component.ts: Fichier TypeScript pour le composant board-backlog.
-    │   │   │   │   │   │   │   └── board-backlog.module.ts: Fichier de définition du module pour le composant 
-    |   |   |   |   |   |   |                                board-backlog.
+    │   │   │   │   │   │   │   ├── board-backlog.component.html: Template HTML pour le composant 
+    |   |   |   |   |   |   |   |                                 board-backlog.
+    │   │   │   │   │   │   │   ├── board-backlog.component.scss: Feuille de style pour le composant 
+    |   |   |   |   |   |   |   |                                 board-backlog.
+    │   │   │   │   │   │   │   ├── board-backlog.component.ts: Fichier TypeScript pour le composant 
+    |   |   |   |   |   |   |   |                               board-backlog.
+    │   │   │   │   │   │   │   └── board-backlog.module.ts: Fichier de définition du module pour le 
+    |   |   |   |   |   |   |                                composant board-backlog.
     │   │   │   │   │   │   ├── create-a-board: Composant pour créer un nouveau tableau.
-    │   │   │   │   │   │   │   ├── create-a-board.component.html: Template HTML pour le composant create-a-board.
-    │   │   │   │   │   │   │   ├── create-a-board.component.scss: Feuille de style pour le composant create-a-board.
-    │   │   │   │   │   │   │   └── create-a-board.component.ts: Fichier TypeScript pour le composant create-a-board.
+    │   │   │   │   │   │   │   ├── create-a-board.component.html: Template HTML pour le composant 
+    |   |   |   |   |   |   |   |                                  create-a-board.
+    │   │   │   │   │   │   │   ├── create-a-board.component.scss: Feuille de style pour le composant 
+    |   |   |   |   |   |   |   |                                  create-a-board.
+    │   │   │   │   │   │   │   └── create-a-board.component.ts: Fichier TypeScript pour le composant 
+    |   |   |   |   |   |   |                                    create-a-board.
     │   │   │   │   │   │   └── create-a-task: Composant pour créer une nouvelle tâche.
-    │   │   │   │   │   │       ├── create-a-task.component.html: Template HTML pour le composant create-a-task.
-    │   │   │   │   │   │       ├── create-a-task.component.scss: Feuille de style pour le composant create-a-task.
-    │   │   │   │   │   │       └── create-a-task.component.ts: Fichier TypeScript pour le composant create-a-task.
+    │   │   │   │   │   │       ├── create-a-task.component.html: Template HTML pour le composant 
+    |   |   |   |   |   |       |                                 create-a-task.
+    │   │   │   │   │   │       ├── create-a-task.component.scss: Feuille de style pour le composant 
+    |   |   |   |   |   |       |                                 create-a-task.
+    │   │   │   │   │   │       └── create-a-task.component.ts: Fichier TypeScript pour le composant
+    |   |   |   |   |   |                                       create-a-task.
     │   │   │   │   │   ├── core.module.ts: Fichier de définition du module central.
     │   │   │   │   │   ├── service: Répertoire pour les services centraux.
     │   │   │   │   │   │   ├── kanban.service.ts: Service pour gérer les opérations liées à Kanban.
     │   │   │   │   │   │   └── task.service.ts: Service pour gérer les opérations liées aux tâches.
     │   │   │   │   │   └── utils: Services utilitaires.
-    │   │   │   │   │       └── string-utils.service.ts: Service pour les fonctions utilitaires de manipulation 
-    |   |   |   |   |                                    de chaînes de caractères.
+    │   │   │   │   │       └── string-utils.service.ts: Service pour les fonctions utilitaires de  
+    |   |   |   |   |                                    manipulation de chaînes de caractères.
     │   │   │   │   ├── app-routing.module.ts: Module de routage pour l'application Angular.
     │   │   │   │   ├── app.component.html: Template HTML pour le composant racine de l'application.
     │   │   │   │   ├── app.component.scss: Feuille de style pour le composant racine de l'application.
@@ -300,10 +310,14 @@ Lorsque le serveur est lancé, l'URL **/api/docs/ui** ou **/api/docs/swagger-ui/
     │   │   │   │       │   ├── settings.component.scss: Feuille de style pour le composant settings.
     │   │   │   │       │   └── settings.component.ts: Fichier TypeScript pour le composant settings.
     │   │   │   │       └── task-details: Composant pour afficher les détails d'une tâche.
-    │   │   │   │           ├── task-details.component.html: Template HTML pour le composant task-details.
-    │   │   │   │           ├── task-details.component.scss: Feuille de style pour le composant task-details.
-    │   │   │   │           └── task-details.component.ts: Fichier TypeScript pour le composant task-details.
-    │   │   │   ├── assets: Répertoire pour les ressources statiques telles que les images, les polices, etc.
+    │   │   │   │           ├── task-details.component.html: Template HTML pour le composant
+    |   |   |   |           |                                task-details.
+    │   │   │   │           ├── task-details.component.scss: Feuille de style pour le composant
+    |   |   |   |           |                                task-details.
+    │   │   │   │           └── task-details.component.ts: Fichier TypeScript pour le composant 
+    |   |   |   |                                          task-details.
+    │   │   │   ├── assets: Répertoire pour les ressources statiques telles que les images, 
+    |   |   |   |           les polices, etc.
     │   │   │   ├── favicon.ico: L'Icon de l'application Angular.
     │   │   │   ├── index.html: Le fichier HTML principal qui charge l'application Angular.
     │   │   │   ├── main.ts: Le point d'entrée principal pour l'application Angular.
@@ -315,7 +329,8 @@ Lorsque le serveur est lancé, l'URL **/api/docs/ui** ou **/api/docs/swagger-ui/
     │   │   └── ch: Package de base pour l'application backend.
     │   │       └── ethann: *
     │   │           └── tpi: *
-    │   │               ├── KanbanWebApplication.java: Classe principale pour exécuter l'application Spring Boot.
+    │   │               ├── KanbanWebApplication.java: Classe principale pour exécuter 
+    |   |               |                              l'application Spring Boot.
     │   │               ├── configuration: Contient les classes de configuration.
     │   │               │   ├── BeanConfiguration.java: Classe de configuration pour les beans Spring.
     │   │               │   └── WebConfig.java: Classe de configuration web.
@@ -350,7 +365,8 @@ Lorsque le serveur est lancé, l'URL **/api/docs/ui** ou **/api/docs/swagger-ui/
     │   │                   ├── KanbanService.java: Interface pour le service Kanban.
     │   │                   ├── TaskService.java: Interface pour le service Task.
     │   │                   └── impl: Implémentations des services.
-    │   │                       ├── DefaultKanbanService.java: Implémentation par défaut du service Kanban.
+    │   │                       ├── DefaultKanbanService.java: Implémentation par défaut du 
+    |   |                       |                              service Kanban.
     │   │                       └── DefaultTaskService.java: Implémentation par défaut du service Task.
     │   └── resources: Contient les ressources statiques et les fichiers de configuration.
     │       ├── application-test.yml: Fichier de configuration pour les tests.
@@ -484,7 +500,8 @@ https://stackoverflow.com/questions/4094126/how-to-add-border-radius-on-table-ro
 https://app.diagrams.net/ \
 https://www.markdownguide.org/basic-syntax/ \
 https://www.ganttproject.biz/ \
-https://en.wikipedia.org/wiki/Kanban_(development)#:~:text=Kanban%20(Japanese%3A%20%E7%9C%8B%E6%9D%BF%2C%20meaning,A%20Kanban%20board
+https://en.wikipedia.org/wiki/Kanban_(development)#:~:text=Kanban%20(Japanese%3A%20%E7%9C%8B%E6%9D%BF%2C%20meaning,A%20Kanban%20board \
+https://www.figma.com/
 
 ### GitIgnore
 
@@ -497,44 +514,39 @@ https://dbeaver.io/ \
 https://regex101.com/ 
 
 ## Glossaire
-
-- **Kanban** : La méthode Kanban est une technique de gestion visuelle des projets qui utilise des tableaux pour représenter les tâches à réaliser, en cours et terminées. Cette méthode est largement utilisée dans le domaine de la gestion de projets et de la production, notamment dans les environnements Agile.
 - **Agile (Méthodologie)** : L'Agilité est une approche itérative et incrémentale du développement logiciel qui met l'accent sur la collaboration, la flexibilité et la réactivité aux changements. Les méthodologies Agile, telles que Scrum et Kanban, visent à améliorer la qualité, la productivité et la satisfaction des clients en favorisant une approche itérative et collaborative du développement.
-- **MVC** : Modèle-Vue-Contrôleur, un modèle d'architecture logicielle qui sépare les données (Modèle), la présentation (Vue) et la logique de contrôle (Contrôleur) dans une application.
-  - **Modèle** : Le modèle représente les données et la logique métier d'une application. Il est responsable de la gestion des données, des opérations CRUD (Create, Read, Update, Delete) et de la validation des données.
-  - **Vue** : Une vue est une interface utilisateur graphique qui affiche les données et les éléments interactifs d'une application. Elle est responsable de la présentation des données, de la collecte des entrées utilisateur et de l'affichage des résultats des opérations.
-  - **Contrôleur** : Le contrôleur est un composant qui gère les requêtes HTTP, la communication entre le modèle et la vue. Il est responsable de la coordination des actions, de la gestion des événements et de la mise à jour de l'interface utilisateur.
-- **Spring** : Un framework Java populaire pour le développement d'applications d'entreprise. Il offre une architecture modulaire, des fonctionnalités de sécurité avancées et une intégration transparente avec d'autres technologies Java.
-- **REST API** : Une interface de programmation d'application basée sur les principes REST pour l'accès aux ressources et la manipulation des données. Elle utilise des méthodes HTTP standard telles que GET, POST, PUT et DELETE pour les opérations CRUD.
-- **Spring Boot** : Spring Boot est un framework open source basé sur Java qui simplifie considérablement le développement et la mise en déploiement d'applications autonomes, évolutives et fiables. Il s'appuie sur le puissant framework Spring, offrant une expérience de développement exceptionnellement productive grâce à l'utilisation d'outils dits « opinionated », c'est-à-dire qui proposent des solutions par défaut judicieuses et configurables.
-- **HTTP** : Hypertext Transfer Protocol, un protocole de communication utilisé pour transférer des données sur le Web. Il définit les méthodes de requête, les codes de statut et les en-têtes pour la communication entre les clients et les serveurs.
-- **CRUD** : Create, Read, Update, Delete, les opérations de base pour la gestion des données dans une application. Elles correspondent aux actions de création, de lecture, de mise à jour et de suppression des données.
-- **Projection** : Une requête de projection est une requête qui renvoie une vue partielle ou transformée des données d'une entité. Elle permet de sélectionner uniquement les champs nécessaires et d'éviter le surchargement des données.
-- **Exception** : Une exception est un événement anormal ou une erreur qui se produit pendant l'exécution d'un programme. Les exceptions sont utilisées pour gérer les erreurs, les conditions exceptionnelles et les situations imprévues dans une application.
-- **Repository** : Un repository est un composant de Spring Data qui fournit des méthodes pour accéder et manipuler les données d'une entité. Il encapsule les opérations CRUD (Create, Read, Update, Delete) et fournit des méthodes de requête personnalisées pour interagir avec la base de données.
-- **Service** : Un service est un composant de Spring qui contient la logique fonctionnelle d'une application. Il est responsable de la gestion des opérations métier, de la coordination des actions et de la communication entre les différentes couches de l'application.
-- **DTO** : Un Data Transfer Object (DTO) est un modèle de conception utilisé pour transférer des données entre les différentes couches d'une application. Les DTO sont particulièrement utiles dans les applications complexes où il est nécessaire de séparer les préoccupations, de réduire les dépendances et de faciliter la gestion des données.
 - **Angular** : Un framework JavaScript pour le développement d'applications web front-end. Il est basé sur TypeScript et suit une architecture modulaire pour organiser les composants, les services et les modules de l'application.
-- **Gantt Chart** : Un diagramme de planification pour représenter les tâches et les délais dans un projet. Il est largement utilisé dans la gestion de projets pour visualiser les dépendances et les échéances des tâches.
-- **Maven** : Un outil de gestion de projet pour la construction, le test et le déploiement d'applications Java. Il utilise un modèle de projet basé sur des fichiers de configuration XML pour définir les dépendances, les plugins et les tâches de build.
-- **NodeJS** : Un environnement d'exécution JavaScript basé sur le moteur V8 de Google Chrome. Il permet d'exécuter du code JavaScript côté serveur et de construire des applications web dynamiques.
-- **NPM** : Node Package Manager, un gestionnaire de paquets pour les applications JavaScript. Il permet d'installer, de mettre à jour et de gérer les dépendances des projets NodeJS.
 - **Angular Material** : Une bibliothèque de composants pour Angular basée sur le Material Design de Google. Elle offre une variété de composants prêts à l'emploi pour la conception d'interfaces utilisateur modernes et réactives.
 - **Backend** : La partie serveur d'une application web qui gère les requêtes HTTP, les opérations de base de données et la logique métier. Il communique avec le frontend pour fournir des données et des services aux utilisateurs.
+- **Bean** : Un objet Java qui est instancié, assemblé et géré par un conteneur IoC (Inversion of Control) tel que Spring. Les beans sont des composants réutilisables qui encapsulent la logique métier, les données et les services d'une application.
+- **CRUD** : Create, Read, Update, Delete, les opérations de base pour la gestion des données dans une application. Elles correspondent aux actions de création, de lecture, de mise à jour et de suppression des données.
+- **CSS** : Cascading Style Sheets, un langage de feuille de style utilisé pour la présentation et la mise en forme des pages web. Il permet de définir les styles, les couleurs, les polices et les mises en page des éléments HTML.
+- **DTO** : Un Data Transfer Object (DTO) est un modèle de conception utilisé pour transférer des données entre les différentes couches d'une application. Les DTO sont particulièrement utiles dans les applications complexes où il est nécessaire de séparer les préoccupations, de réduire les dépendances et de faciliter la gestion des données.
+- **Drag&Drop** : Une fonctionnalité qui permet de déplacer des éléments d'une interface utilisateur en les faisant glisser et en les déposant à un nouvel emplacement. Elle est largement utilisée dans les applications web pour organiser, trier et réorganiser les éléments de l'interface utilisateur.
+- **Exception** : Une exception est un événement anormal ou une erreur qui se produit pendant l'exécution d'un programme. Les exceptions sont utilisées pour gérer les erreurs, les conditions exceptionnelles et les situations imprévues dans une application.
 - **Frontend** : La partie client d'une application web qui interagit avec les utilisateurs finaux. Il affiche l'interface utilisateur, collecte les entrées des utilisateurs et communique avec le backend pour récupérer des données et des services.
+- **Gantt Chart** : Un diagramme de planification pour représenter les tâches et les délais dans un projet. Il est largement utilisé dans la gestion de projets pour visualiser les dépendances et les échéances des tâches.
 - **Git** : Un système de contrôle de version distribué pour le suivi des modifications du code source, la collaboration et la gestion des branches de développement. Il est largement utilisé dans le développement logiciel pour gérer les versions du code et faciliter le travail en équipe.
-- **Regex** : Les expressions régulières sont des motifs de recherche utilisés pour la correspondance de chaînes de caractères. Elles permettent de rechercher, de valider et de manipuler des données textuelles de manière efficace.
-- **Markdown** : Un langage de balisage léger pour la rédaction de documents structurés en texte brut. Il est largement utilisé pour la documentation, les fichiers README et les pages web statiques.
 - **GitIgnore** : Un fichier de configuration utilisé pour ignorer les fichiers et les répertoires dans un dépôt Git. Il permet de spécifier les fichiers qui ne doivent pas être suivis par Git, tels que les fichiers de configuration locaux et les fichiers temporaires.
 - **HTML** : HyperText Markup Language, le langage de balisage standard pour la création de pages web. Il définit la structure et le contenu des pages web en utilisant des balises et des attributs.
-- **CSS** : Cascading Style Sheets, un langage de feuille de style utilisé pour la présentation et la mise en forme des pages web. Il permet de définir les styles, les couleurs, les polices et les mises en page des éléments HTML.
-- **JavaScript** : Un langage de programmation de script utilisé pour ajouter de l'interactivité et de la dynamique aux pages web. Il est largement utilisé pour la validation des formulaires, les animations et les effets visuels.
-- **TypeScript** : Un sur-ensemble de JavaScript qui ajoute des fonctionnalités de typage statique et de programmation orientée objet au langage. Il est largement utilisé dans le développement d'applications Angular pour améliorer la productivité et la qualité du code.
+- **HTTP** : Hypertext Transfer Protocol, un protocole de communication utilisé pour transférer des données sur le Web. Il définit les méthodes de requête, les codes de statut et les en-têtes pour la communication entre les clients et les serveurs.
 - **Java** : Un langage de programmation orienté objet largement utilisé pour le développement d'applications web, mobiles et d'entreprise. Il est connu pour sa portabilité, sa fiabilité et sa performance.
-- **Bean** : Un objet Java qui est instancié, assemblé et géré par un conteneur IoC (Inversion of Control) tel que Spring. Les beans sont des composants réutilisables qui encapsulent la logique métier, les données et les services d'une application.
-- **Drag&Drop** : Une fonctionnalité qui permet de déplacer des éléments d'une interface utilisateur en les faisant glisser et en les déposant à un nouvel emplacement. Elle est largement utilisée dans les applications web pour organiser, trier et réorganiser les éléments de l'interface utilisateur.
 - **JSON** : JavaScript Object Notation, un format de données léger et lisible par l'homme pour l'échange de données. Il est largement utilisé dans les applications web pour représenter les objets, les tableaux et les valeurs de manière structurée.
+- **Kanban** : La méthode Kanban est une technique de gestion visuelle des projets qui utilise des tableaux pour représenter les tâches à réaliser, en cours et terminées. Cette méthode est largement utilisée dans le domaine de la gestion de projets et de la production, notamment dans les environnements Agile.
+- **Markdown** : Un langage de balisage léger pour la rédaction de documents structurés en texte brut. Il est largement utilisé pour la documentation, les fichiers README et les pages web statiques.
+- **Maven** : Un outil de gestion de projet pour la construction, le test et le déploiement d'applications Java. Il utilise un modèle de projet basé sur des fichiers de configuration XML pour définir les dépendances, les plugins et les tâches de build.
+- **MVC** : Modèle-Vue-Contrôleur, un modèle d'architecture logicielle qui sépare les données (Modèle), la présentation (Vue) et la logique de contrôle (Contrôleur) dans une application.
+- **NodeJS** : Un environnement d'exécution JavaScript basé sur le moteur V8 de Google Chrome. Il permet d'exécuter du code JavaScript côté serveur et de construire des applications web dynamiques.
+- **NPM** : Node Package Manager, un gestionnaire de paquets pour les applications JavaScript. Il permet d'installer, de mettre à jour et de gérer les dépendances des projets NodeJS.
 - **OpenApi** : Une spécification de description d'API pour définir et documenter les API RESTful. Elle permet de décrire les ressources, les opérations, les paramètres et les réponses des API de manière standardisée et lisible par machine.
+- **Pom** : Project Object Model, un fichier de configuration XML utilisé par Maven pour définir les dépendances, les plugins et les tâches de build d'un projet Java. Il contient des informations sur le projet, les dépendances, les versions et les paramètres de build.
+- **Projection** : Une requête de projection est une requête qui renvoie une vue partielle ou transformée des données d'une entité. Elle permet de sélectionner uniquement les champs nécessaires et d'éviter le surchargement des données.
+- **Regex** : Les expressions régulières sont des motifs de recherche utilisés pour la correspondance de chaînes de caractères. Elles permettent de rechercher, de valider et de manipuler des données textuelles de manière efficace.
+- **Repository** : Un repository est un composant de Spring Data qui fournit des méthodes pour accéder et manipuler les données d'une entité. Il encapsule les opérations CRUD (Create, Read, Update, Delete) et fournit des méthodes de requête personnalisées pour interagir avec la base de données.
+- **REST API** : Une interface de programmation d'application basée sur les principes REST pour l'accès aux ressources et la manipulation des données. Elle utilise des méthodes HTTP standard telles que GET, POST, PUT et DELETE pour les opérations CRUD.
+- **Service** : Un service est un composant de Spring qui contient la logique fonctionnelle d'une application. Il est responsable de la gestion des opérations métier, de la coordination des actions et de la communication entre les différentes couches de l'application.
+- **Spring** : Un framework Java populaire pour le développement d'applications d'entreprise. Il offre une architecture modulaire, des fonctionnalités de sécurité avancées et une intégration transparente avec d'autres technologies Java.
+- **Spring Boot** : Spring Boot est un framework open source basé sur Java qui simplifie considérablement le développement et la mise en déploiement d'applications autonomes, évolutives et fiables. Il s'appuie sur le puissant framework Spring, offrant une expérience de développement exceptionnellement productive grâce à l'utilisation d'outils dits « opinionated », c'est-à-dire qui proposent des solutions par défaut judicieuses et configurables.
 - **Swagger** : Un outil open source pour la conception, la documentation et le test d'API RESTful. Il génère automatiquement une documentation interactive à partir de la spécification OpenAPI pour faciliter l'intégration et la consommation des API.
 - **Swagger UI** : Une interface utilisateur interactive pour visualiser et tester les API RESTful générées par Swagger. Elle permet aux développeurs d'explorer les ressources, les opérations et les paramètres des API de manière conviviale.
-- **Pom** : Project Object Model, un fichier de configuration XML utilisé par Maven pour définir les dépendances, les plugins et les tâches de build d'un projet Java. Il contient des informations sur le projet, les dépendances, les versions et les paramètres de build.
+- **TypeScript** : Un sur-ensemble de JavaScript qui ajoute des fonctionnalités de typage statique et de programmation orientée objet au langage. Il est largement utilisé dans le développement d'applications Angular pour améliorer la productivité et la qualité du code.
