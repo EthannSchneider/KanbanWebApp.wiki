@@ -74,60 +74,60 @@ Les objectifs de ce projet sont les suivants :
 
 ## Planification initiale
 
-![Planification initiale du projet réalisée le premier jour avec GanttProject.](img/PlanificationInitial.png) \
+![Planification initiale du projet réalisée le premier jour avec GanttProject.](tpi/img/PlanificationInitial.png) \
 *Planification initiale du projet réalisée le premier jour avec GanttProject.*
 
 ## Planification initiale détaillé
 
-![Planification détaillée du projet réalisée en début de projet avec Excel.](img/PlanificationDetailler.png) \
+![Planification détaillée du projet réalisée en début de projet avec Excel.](tpi/img/PlanificationDetailler.png) \
 *Planification détaillée du projet réalisée en début de projet avec Excel.*
 
 # Analyse / Conception
 ## Concept
 ### MCD
 
-![Modèle conceptuel de données créé avec draw.io.](img/MCD.jpg) \
+![Modèle conceptuel de données créé avec draw.io.](tpi/img/MCD.jpg) \
 *Modèle conceptuel de données créé avec draw.io.*
 
 ### MLD
 
-![Modèle logique de données généré avec DBeaver.](img/MLD.png) \
+![Modèle logique de données généré avec DBeaver.](tpi/img/MLD.png) \
 *Modèle logique de données généré avec DBeaver.*
 
 ### Maquette/Design Frontend
 #### Acceuil
 
-![La maquette de la page d'acceuil du site.](img/maquette/Home.png) \
+![La maquette de la page d'acceuil du site.](tpi/img/maquette/Home.png) \
 *La maquette de la page d'accueil du site.*
 
 #### Création d'un nouveau board (pop-up)
 
-![La pop-up permettant de créer un nouveau board kanban.](img/maquette/popupCreationKanban.png) \
+![La pop-up permettant de créer un nouveau board kanban.](tpi/img/maquette/popupCreationKanban.png) \
 *La pop-up permettant de créer un nouveau board kanban.*
 
 #### Création d'une nouvelle tâche (pop-up)
 
-![La pop-up permettant de créer une nouvelle tâche dans le board kanban.](img/maquette/popupCreationTache.png) \
+![La pop-up permettant de créer une nouvelle tâche dans le board kanban.](tpi/img/maquette/popupCreationTache.png) \
 *La pop-up permettant de créer une nouvelle tâche dans le board kanban.*
 
 #### L'aperçu du board kanban 
 
-![Le board kanban affiche les tâches que l'on peut déplacer entre les différentes colonnes.](img/maquette/KanbanBoard.png) \
+![Le board kanban affiche les tâches que l'on peut déplacer entre les différentes colonnes.](tpi/img/maquette/KanbanBoard.png) \
 *Le board kanban affiche les tâches que l'on peut déplacer entre les différentes colonnes.*
 
 #### Backlog kanban 
 
-![Le backlog affiche toutes les tâches en cours de création.](img/maquette/KanbanBacklog.png) \
+![Le backlog affiche toutes les tâches en cours de création.](tpi/img/maquette/KanbanBacklog.png) \
 *Le backlog affiche toutes les tâches en cours de création.*
 
 #### Les details d'une tâche 
 
-![La page des détails d'une tâche permet de consulter et de modifier toutes les informations relatives à cette tâche.](img/maquette/TacheDetails.png) \
+![La page des détails d'une tâche permet de consulter et de modifier toutes les informations relatives à cette tâche.](tpi/img/maquette/TacheDetails.png) \
 *La page des détails d'une tâche permet de consulter et de modifier toutes les informations relatives à cette tâche.*
 
 #### Les réglage du board kanban
 
-![Les réglages du board kanban offrent la possibilité de supprimer et de modifier ses paramètres.](img/maquette/boardSetting.png) \
+![Les réglages du board kanban offrent la possibilité de supprimer et de modifier ses paramètres.](tpi/img/maquette/boardSetting.png) \
 *Les réglages du board kanban offrent la possibilité de supprimer et de modifier ses paramètres.*
 
 ## Stratégie de test
@@ -371,22 +371,22 @@ Lorsque le serveur est lancé, l'URL **/api/docs/ui** ou **/api/docs/swagger-ui/
 ## Description des tests effectués
 ### Tests Unitaires (Backend)
 
-![Tests unitaires réalisés pour tester les contrôleurs.](img/test/unitaire/controller.png) \
+![Tests unitaires réalisés pour tester les contrôleurs.](tpi/img/test/unitaire/controller.png) \
 *Tests unitaires réalisés pour tester les contrôleurs.* \
-![Tests unitaires réalisés pour tester les services.](img/test/unitaire/service.png) \
+![Tests unitaires réalisés pour tester les services.](tpi/img/test/unitaire/service.png) \
 *Tests unitaires réalisés pour tester les services.*
 
 ### Tests Manuels (Frontend)
 #### Testeur Nathan 
 
-![Tests réalisés par Nathan Chauveau, l'un de mes camarades de classe.](img/test/manuel/Nathan%201.png) \
-![Tests réalisés par Nathan Chauveau, l'un de mes camarades de classe.](img/test/manuel/Nathan%202.png) \
+![Tests réalisés par Nathan Chauveau, l'un de mes camarades de classe.](tpi/img/test/manuel/Nathan%201.png) \
+![Tests réalisés par Nathan Chauveau, l'un de mes camarades de classe.](tpi/img/test/manuel/Nathan%202.png) \
 *Tests réalisés par Nathan Chauveau, l'un de mes camarades de classe.*
 
 #### Testeur Romain 
 
-![Tests réalisés par Romain Humbert-Droz-Laurent, l'un de mes camarades de classe.](img/test/manuel/Nathan%201.png) \
-![Tests réalisés par Romain Humbert-Droz-Laurent, l'un de mes camarades de classe.](img/test/manuel/Nathan%202.png) \
+![Tests réalisés par Romain Humbert-Droz-Laurent, l'un de mes camarades de classe.](tpi/img/test/manuel/Nathan%201.png) \
+![Tests réalisés par Romain Humbert-Droz-Laurent, l'un de mes camarades de classe.](tpi/img/test/manuel/Nathan%202.png) \
 *Tests réalisés par Romain Humbert-Droz-Laurent, l'un de mes camarades de classe.*
 
 ## Erreurs restantes
@@ -396,15 +396,15 @@ J'ai pu résoudre la plupart des problèmes rencontrés pendant le développemen
 ## Liste des documents fournis
 
 Documents fournis avec le produit :
-- [Manuel de déploiement (en annexe).](DeployManual.md)
-- [Manuel d'utilisation (en annexe).](UserManual.md)
+- [Manuel de déploiement (en annexe).](DeployManual)
+- [Manuel d'utilisation (en annexe).](UserManual)
 
 ### Autres documents du projet
 
-- [Cahier des charges](pdf/technical%20specifications.pdf)
+- [Cahier des charges](tpi/pdf/technical%20specifications.pdf)
 - [Journal de travail](https://github.com/EthannSchneider/KanbanWebApp/wiki/WorkLog)
 - [Dossier de projet (Wiki)](https://github.com/EthannSchneider/KanbanWebApp/wiki/TPI-Report)
-- [Dossier de projet (PDF)](pdf/TPI-Report.pdf)
+- [Dossier de projet (PDF)](tpi/pdf/TPI-Report.pdf)
 - [Repository GitHub](https://github.com/EthannSchneider/KanbanWebApp)
 - [Projet GitHub](https://github.com/users/EthannSchneider/projects/4)
 
