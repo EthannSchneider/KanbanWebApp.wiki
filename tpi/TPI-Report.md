@@ -144,6 +144,9 @@ Les tests manuels seront réalisés sur le frontend développé en Angular. Ils 
 
 ## Planification
 
+![La planification détaillée réelle du projet.](tpi/img/Planification.png) \
+*La planification détaillée réelle du projet.*
+
 La planification du projet a été réalisée sur un tableau Kanban GitHub. La réalisation du projet s'est faite en respectant la méthodologie agile Kanban. Le tableau Kanban comprenait les colonnes suivantes :
 
 - **Backlog** : Tâches à réaliser

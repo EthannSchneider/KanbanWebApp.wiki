@@ -92,3 +92,5 @@
 |               |                 | 30m   | Tags de l'application                                                  |                                                  |
 |               |                 | 20m   | Relecture/Correction                                                   |                                                  |
 | 28 Mai 2024   | 6h20            | 1h15  | Correction d'orthograpge dans la documentation avec Chat GPT           |                                                  |
+|               |                 | 30m   | Restructure du wiki github                                             |                                                  |
+| 30 Mai 2024   | 5h30            | 1h15  | Correction d'orthograpge dans la documentation avec Chat GPT           |                                                  |
