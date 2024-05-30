@@ -415,8 +415,11 @@ J'ai pu résoudre la plupart des problèmes rencontrés pendant le développemen
 ## Liste des documents fournis
 
 Documents fournis avec le produit :
-- [Manuel de déploiement (en annexe).](DeployManual)
-- [Manuel d'utilisation (en annexe).](UserManual)
+- [Manuel de déploiement](DeployManual)
+- [Manuel de déploiement (PDF)](tpi/pdf/DeployManual.pdf)
+- [Manuel d'utilisation](UserManual)
+- [Manuel d'utilisation (PDF)](tpi/pdf/UserManual.pdf)
+
 
 ### Autres documents du projet
 
