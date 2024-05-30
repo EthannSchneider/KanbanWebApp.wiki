@@ -95,4 +95,8 @@
 |               |                 | 35m   | Restructure du wiki github                                             |                                                  |
 |               |                 | 1h    | Mise a jour + mise dans la doc de la planification réel                |                                                  |
 |               |                 | 3h30  | Mise en page du rapport tpi sur word                                   |                                                  |
-| 30 Mai 2024   | 5h30            |       |                                                                        |                                                  |
+| 30 Mai 2024   | 5h30            | 2h    | Mise en page de la documentation rapport de tpi                        |                                                  |
+|               |                 | 1h    | Mise en page de la documentation Manuel de déploiement + d'utilisation |                                                  |
+|               |                 | 1h    | Correction/Finissions de la docuementation + les manuels               |                                                  |
+|               |                 | 1h30  | Impréssion de la documentation                                         |                                                  |
+| Total         | 90h             | 90h   |                                                                        |                                                  |
